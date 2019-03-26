@@ -22,3 +22,9 @@ String getFilename();
 ```
 _@Nullable作为方法的返回标识，在接收返回值时提示开发人员做相应的处理，对Null进行强制性的处理！_
 
+#### 类图
+![类图](https://github.com/JiyangM/spring/blob/master/resources/images/FileSystemResource.png)
+
+
+
+![类图](https://github.com/JiyangM/spring/blob/master/resources/images/FileSystemResourceMethod.png)
