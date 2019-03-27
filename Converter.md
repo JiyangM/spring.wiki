@@ -171,14 +171,11 @@ final class ArrayToCollectionConverter implements ConditionalGenericConverter {
 
 ```
 这段代码中 converterCache 是GenericConversionService中定义的一个软引用类型。（在jvm满的时候（不够），会回收掉不可达对象和软引用对象）
-```
+```java
 private final Map<ConverterCacheKey, GenericConverter> converterCache = new ConcurrentReferenceHashMap<>(64);
 ```
-当converterCache中不存在对象时
-
-
-
-
 
 ### ConversionService 是转换器的门面
 ![](https://github.com/JiyangM/spring/blob/master/resources/images/DefaultConversionService.png)
+
+
