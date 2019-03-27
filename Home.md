@@ -5,7 +5,10 @@
   - [Application 与 ResourceLoader](https://github.com/JiyangM/spring/wiki/ApplicationContext&ResourceLoader)
   - [ResourceUtils](https://github.com/JiyangM/spring/wiki/ResourcesUtils) 💡
 -----
-- [PropertySource&Environment]()
+
+- [PropertySource&Environment 属性资源&环境上下文]()
+  - [PropertySource]()
+
 ---
 
 - [Annotation]()
