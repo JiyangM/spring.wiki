@@ -8,7 +8,8 @@
 
 
 - [PropertySource&Environment 属性资源&环境上下文]()
-  - [PropertySource]()
+  - [PropertySource](https://github.com/JiyangM/spring/wiki/PropertySource)
+  - [PropertyResolver]()
 
 
 
