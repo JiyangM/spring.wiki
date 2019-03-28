@@ -25,7 +25,7 @@
   - [@EventListener]()
   - [@Order]()
   - [@Async]()
-  - [@lazy]
+  - [@lazy]()
   - [JSR-250](https://github.com/JiyangM/spring/wiki/JSR-250)
 
 
