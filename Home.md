@@ -25,6 +25,7 @@
   - [@EventListener]()
   - [@Order]()
   - [@Async]()
+  - [JSR-250]
 
 
 
