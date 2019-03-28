@@ -29,6 +29,7 @@
   - [@lazy](https://github.com/JiyangM/spring/wiki/@lazy)
   - [@Import]()
   - [@Profile]()
+  - [@Value]
   - [JSR-250](https://github.com/JiyangM/spring/wiki/JSR-250)
   - [JSR-330](https://github.com/JiyangM/spring/wiki/JSR-330)
 
