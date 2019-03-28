@@ -25,7 +25,7 @@
   - [@EventListener]()
   - [@Order]()
   - [@Async]()
-  - [@Scope]()
+  - [@Scope](https://github.com/JiyangM/spring/wiki/@Scope)
   - [@lazy](https://github.com/JiyangM/spring/wiki/@lazy)
   - [JSR-250](https://github.com/JiyangM/spring/wiki/JSR-250)
   - [JSR-330](https://github.com/JiyangM/spring/wiki/JSR-250)
