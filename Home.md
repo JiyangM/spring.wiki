@@ -51,3 +51,8 @@
     - [AutoCloseable](http://localhost:4567/AutoCloseable)
 - #### util
   - [WeakHashMap](http://localhost:4567/WeakHashMap)
+
+
+## Design Patterns
+
+- #### [单例]()
