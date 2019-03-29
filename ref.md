@@ -9,6 +9,53 @@
 - PhantomReference 虚引用，包外可直接使用。通过get获取强引用时，永远获取不到。不知道干嘛用的！
 
 
+demo
+
+```java
+
+ private static class Page {
+        // TODO: prevent the document from being modified
+        private Document doc;
+        private String content;
+        private ContentType contentType;
+        private int httpStatus;
+        private long lastModified;
+        
+        public Page(Document doc, String content, ContentType contenType, int httpStatus, long lastModified) {
+            this.doc = doc;
+            this.content = content;
+            this.contentType = contenType;
+            this.httpStatus = httpStatus;
+            this.lastModified = lastModified;
+        }
+    }
+
+
+private volatile transient SoftReference<Page> pageRef;
+
+
+private Page doGet() throws IOException {
+        if (pageRef != null) {
+            Page page = pageRef.get();
+            if (page != null) {
+                return page;
+            }
+        }
+
+        try (PageReader reader = connectionBuilder().reader()) {
+            return setPage(fetchPage(reader));
+        }
+    }
+
+
+private Page setPage(Page page) {
+        page.doc.setDocumentURI(uri.toString());
+        pageRef = new SoftReference<>(page);
+        return page;
+    }
+
+```
+
 #### weakHashMap 是weakReference的一种默认实现。 他可以解决HashMap的内存溢出问题。
 当我们需要一种大的hash缓存表时，可以使用weakHashMap 。
 详见 [weakHashMap]()
