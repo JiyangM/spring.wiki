@@ -42,4 +42,4 @@
 ## JDK
 - #### lang
   - [annoation](http://localhost:4567/lang-dot-annoation)
-  - [invoke]()
+  - [invoke](http://localhost:4567/invoke)
