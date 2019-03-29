@@ -50,6 +50,7 @@
     - [Appendable](http://localhost:4567/Appendable)
     - [AutoCloseable](http://localhost:4567/AutoCloseable)
     - [Runnable](http://localhost:4567/Runnable)
+    - [Thread](http://localhost:4567/Thread)
 - #### util
   - [WeakHashMap](http://localhost:4567/WeakHashMap)
 
