@@ -46,4 +46,4 @@
   - [management](http://localhost:4567/invoke)
   - [ref](http://localhost:4567/invoke)
 - #### util
-  - [WeakHashMap]()
+  - [WeakHashMap](http://localhost:4567/WeakHashMap)
