@@ -47,6 +47,6 @@
     - [management](http://localhost:4567/invoke)
     - [ref](http://localhost:4567/invoke)
   - ###### interface
-    - [Appendable]()
+    - [Appendable](http://localhost:4567/Appendable)
 - #### util
   - [WeakHashMap](http://localhost:4567/WeakHashMap)
