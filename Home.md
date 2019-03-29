@@ -41,4 +41,4 @@
 
 ## JDK
 - #### lang
-  - [annoation]()
+  - [annoation](http://localhost:4567/lang-dot-annoation)
