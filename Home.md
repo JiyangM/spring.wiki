@@ -41,10 +41,12 @@
 
 ## JDK
 - #### lang
-  - [annoation package](http://localhost:4567/lang-dot-annoation)
-  - [invoke package](http://localhost:4567/invoke)
-  - [management package](http://localhost:4567/invoke)
-  - [ref package](http://localhost:4567/invoke)
-  - [Appendable interface]()
+  - ###### package
+    - [annoation](http://localhost:4567/lang-dot-annoation)
+    - [invoke](http://localhost:4567/invoke)
+    - [management](http://localhost:4567/invoke)
+    - [ref](http://localhost:4567/invoke)
+  - ###### interface
+    - [Appendable]()
 - #### util
   - [WeakHashMap](http://localhost:4567/WeakHashMap)
