@@ -1,5 +1,7 @@
 ##### 1.java.lang.management 提供管理接口，用于监视和管理 Java 虚拟机以及 Java 虚拟机在其上运行的操作系统。它同时允许从本地和远程对正在运行的 Java 虚拟机进行监视和管理。
 
+#### java 监控虚拟机的一些辅助类都是基于management 包实现的。
+
 主要接口：
 
 - ClassLoadingMXBean  Java虚拟机的类加载系统。
