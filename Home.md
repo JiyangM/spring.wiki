@@ -49,7 +49,7 @@
   - ###### interface
     - [Appendable](http://localhost:4567/Appendable)
     - [AutoCloseable](http://localhost:4567/AutoCloseable)
-    - [Runnable]()
+    - [Runnable](http://localhost:4567/Runnable)
 - #### util
   - [WeakHashMap](http://localhost:4567/WeakHashMap)
 
