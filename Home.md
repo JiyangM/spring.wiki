@@ -48,6 +48,6 @@
     - [ref](http://localhost:4567/invoke)
   - ###### interface
     - [Appendable](http://localhost:4567/Appendable)
-    - [AutoCloseable]()
+    - [AutoCloseable](http://localhost:4567/AutoCloseable)
 - #### util
   - [WeakHashMap](http://localhost:4567/WeakHashMap)
