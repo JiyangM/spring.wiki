@@ -55,7 +55,7 @@
   - ##### current
   - [WeakHashMap](http://localhost:4567/WeakHashMap)
   - ##### 集合
-    - [List]()
+    - [List](http://localhost:4567/List)
 
 ## Design Patterns
 
