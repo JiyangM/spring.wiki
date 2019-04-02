@@ -1,4 +1,5 @@
 ##### 1.HashMap 线程不安全。
+
 ##### 2.HashTable 效率低下。
 
 HashTable使用synchronized保证线程安全，在线程竞争激烈的情况下效率很低。因为如果一个线程访问HashTable 的synchronized方法，其他线程就要进入阻塞或者轮训状态，既不能读也不能写。
