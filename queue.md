@@ -1,10 +1,109 @@
-### Queue和List、Set处于同一级别。
+- #### LinkedBlockingQueue：
 
-- add        增加一个元索                     如果队列已满，则抛出一个IIIegaISlabEepeplian异常
-- remove   移除并返回队列头部的元素    如果队列为空，则抛出一个NoSuchElementException异常
-- element  返回队列头部的元素             如果队列为空，则抛出一个NoSuchElementException异常
-- offer       添加一个元素并返回true       如果队列已满，则返回false
-- poll         移除并返问队列头部的元素    如果队列为空，则返回null
-- peek       返回队列头部的元素             如果队列为空，则返回null
-- put         添加一个元素                      如果队列满，则阻塞
-- take        移除并返回队列头部的元素     如果队列为空，则阻塞
+```java
+// 容量大小
+private final int capacity;
+
+// 元素个数，因为有2个锁，存在竞态条件，使用AtomicInteger
+private final AtomicInteger count = new AtomicInteger(0);
+
+// 头结点
+private transient Node<E> head;
+
+// 尾节点
+private transient Node<E> last;
+
+// 拿锁
+private final ReentrantLock takeLock = new ReentrantLock();
+
+// 拿锁的条件对象
+private final Condition notEmpty = takeLock.newCondition();
+
+// 放锁
+private final ReentrantLock putLock = new ReentrantLock();
+
+// 放锁的条件对象
+private final Condition notFull = putLock.newCondition();
+```
+
+##### LinkedBlockingQueue 使用2个锁，放锁和拿锁，锁实现是ReentrantLock，所以LinkedBlockingQueue的读写之间可以并行运行，但是单独针对读或者写来说是阻塞的。
+
+```java
+ public static void test1() {
+        //当没有数据插入元素会阻塞当前线程
+        try {
+            OptionT.queue.take();
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+        //该句话一直没有打印出看来
+        System.out.println("hello LinkedBlockingQueue");
+
+        // 两个线程不发生阻塞
+        ExecutorService service = Executors.newFixedThreadPool(2);
+        service.execute(new Runnable() {
+            @Override
+            public void run() {
+                try {
+                    OptionT.queue.take();
+                } catch (InterruptedException e) {
+                    e.printStackTrace();
+                }
+            }
+        });
+        service.execute(new Runnable() {
+            @Override
+            public void run() {
+                System.out.println("hello");
+            }
+        });
+```
+```java
+    public static void test2() {
+        //插入删除可并行执行
+        ExecutorService service = Executors.newFixedThreadPool(2);
+
+        for (int i = 0; i < 5; i++) {
+            service.execute(new Task(i));
+        }
+
+        for (int i = 0; i < 5; i++) {
+            service.execute(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        System.out.println(OptionT.queue.take());
+                    } catch (InterruptedException e) {
+                        e.printStackTrace();
+                    }
+                }
+            });
+        }
+    }
+
+    public static class Task implements Runnable {
+
+        private Integer i;
+
+        public Task(Integer i) {
+            this.i = i;
+        }
+
+        @Override
+        public void run() {
+            try {
+                Thread.sleep(20);
+                OptionT.queue.add(i + "");
+            } catch (InterruptedException e) {
+                e.printStackTrace();
+            }
+        }
+    }
+```
+```java
+1
+0
+3
+2
+4
+```
