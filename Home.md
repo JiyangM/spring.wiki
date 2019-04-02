@@ -55,7 +55,6 @@
 - #### beans
   - [@Transient](http://localhost:4567/Transient)
 - #### util
-  - ##### current
   - [WeakHashMap](http://localhost:4567/WeakHashMap)
   - ##### 集合
     - [List](http://localhost:4567/List)
