@@ -73,4 +73,4 @@
   - ##### Set
     - ###### [CopyOnWriteArraySet](http://localhost:4567/create/CopyOnWriteArraySet)
   - ##### Map
-    - ###### [ConcurrentHashMap]()
+    - ###### [ConcurrentHashMap](http://localhost:4567/ConcurrentHashMap)
