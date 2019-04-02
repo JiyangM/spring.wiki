@@ -1,0 +1,1 @@
+### ConcurrentHashMap 内部使用锁分离技术，减少了锁的竞争。
