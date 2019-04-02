@@ -67,7 +67,7 @@
 ## concurrent
 - #### 并发框架
     - ###### [Executors](http://localhost:4567/Executors)
-- #### [Queue阻塞队列](http://localhost:4567/queue)
+
 - #### 并发数据结构
   - ##### List
     - ###### [Vector & CopyOnWriteArrayList](http://localhost:4567/Vector-and-CopyOnWriteArrayList)
@@ -77,3 +77,4 @@
     - ###### [HashTable & ConcurrentHashMap](http://localhost:4567/ConcurrentHashMap)
   - ##### Queue
     - ###### [ConcurrentLinkedQueue](http://localhost:4567/CurrentQueue)
+    - ###### [阻塞队列](http://localhost:4567/queue)
