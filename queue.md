@@ -107,3 +107,8 @@ private final Condition notFull = putLock.newCondition();
 2
 4
 ```
+
+方法：
+- take方法对于没数据的情况下会阻塞
+- poll方法删除链表头结点
+- remove方法删除指定的对象，需要注意的是remove方法由于要删除的数据的位置不确定，需要2个锁同时加锁。
