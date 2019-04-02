@@ -74,3 +74,5 @@
     - ###### [CopyOnWriteArraySet](http://localhost:4567/create/CopyOnWriteArraySet)
   - ##### Map
     - ###### [ConcurrentHashMap](http://localhost:4567/ConcurrentHashMap)
+  - ##### Queue
+    - ###### [ConcurrentLinkedQueue](http://localhost:4567/CurrentQueue)
