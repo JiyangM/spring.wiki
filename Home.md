@@ -85,7 +85,7 @@
 - #### 并发-控制方法
   - ##### 内部锁 
     - [volatile](http://localhost:4567/volatile) 
-    - [synchronized]() 
+    - [synchronized](http://localhost:4567/synchronized) 
   - ##### 重入锁
   - ##### 读写锁
   - ##### 信号量
