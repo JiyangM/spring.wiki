@@ -67,7 +67,7 @@
 ## concurrent
 - #### 并发编程-重要性质
     - ###### [原子性](http://localhost:4567/automic)
-    - ###### [可见性]()
+    - ###### [可见性](http://localhost:4567/see)
     - ###### [有序性]()
 - #### 并发框架
     - ###### [Executors](http://localhost:4567/Executors)
