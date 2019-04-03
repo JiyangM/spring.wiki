@@ -65,10 +65,14 @@
 
 
 ## concurrent
+- #### 并发编程-重要性质
+    - ###### [原子性]()
+    - ###### [可见性]()
+    - ###### [有序性]()
 - #### 并发框架
     - ###### [Executors](http://localhost:4567/Executors)
 
-- #### 并发数据结构
+- #### 并发-数据结构
   - ##### List
     - ###### [Vector & CopyOnWriteArrayList](http://localhost:4567/Vector-and-CopyOnWriteArrayList)
   - ##### Set
@@ -78,7 +82,7 @@
   - ##### Queue
     - ###### [ConcurrentLinkedQueue](http://localhost:4567/CurrentQueue)
     - ###### [阻塞队列](http://localhost:4567/queue)
-- #### 并发控制方法
+- #### 并发-控制方法
   - ##### 内部锁 
     - ###### [volatile]() 
     - ###### [synchronized]() 
