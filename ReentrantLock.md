@@ -36,6 +36,9 @@
         }
 ```
 
+---
+
+
 #### 可重入锁？
 
 **自己可以再次获取自己的内部锁。**
@@ -104,3 +107,14 @@ public class OptionT {
 方法1获得ReentrantLock锁运行了
 方法1里面调用的方法2重入ReentrantLock锁,也正常运行了
 ```
+
+---
+
+#### synchronized 和 ReentrantLock比较
+
+- 都是可重入锁
+- synchronized 不会产生死锁，ReentrantLock需要在finally中释放锁
+- ReentrantLock 具有公平锁还有非公平锁的实现。（公平锁耗时）
+- ReentrantLock 可以知道有没有成功获取锁
+- Lock可以让等待锁的线程响应中断
+
