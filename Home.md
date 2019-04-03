@@ -84,7 +84,7 @@
     - ###### [阻塞队列](http://localhost:4567/queue)
 - #### 并发-控制方法
   - ##### 内部锁 
-    - ###### [volatile]() 
+    - ###### [volatile](http://localhost:4567/volatile) 
     - ###### [synchronized]() 
   - ##### 重入锁
   - ##### 读写锁
