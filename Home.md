@@ -79,7 +79,9 @@
     - ###### [ConcurrentLinkedQueue](http://localhost:4567/CurrentQueue)
     - ###### [阻塞队列](http://localhost:4567/queue)
 - #### 并发控制方法
-  - ##### 内部锁
+  - ##### 内部锁 
+    - ###### [volatile]() 
+    - ###### [synchronized]() 
   - ##### 重入锁
   - ##### 读写锁
   - ##### 信号量
