@@ -87,5 +87,6 @@
     - [volatile](http://localhost:4567/volatile) 
     - [synchronized](http://localhost:4567/synchronized) 
   - ##### 重入锁
+    - [ReentrantLock & synchronized](http://localhost:4567/ReentrantLock)
   - ##### 读写锁
   - ##### 信号量
