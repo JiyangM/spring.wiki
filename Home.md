@@ -66,26 +66,26 @@
 
 ## concurrent
 - #### 并发编程-重要性质
-    - ###### [原子性](http://localhost:4567/automic)
-    - ###### [可见性](http://localhost:4567/see)
-    - ###### [有序性](http://localhost:4567/order)
+    - [原子性](http://localhost:4567/automic)
+    - [可见性](http://localhost:4567/see)
+    - [有序性](http://localhost:4567/order)
 - #### 并发框架
-    - ###### [Executors](http://localhost:4567/Executors)
+    - [Executors](http://localhost:4567/Executors)
 
 - #### 并发-数据结构
   - ##### List
-    - ###### [Vector & CopyOnWriteArrayList](http://localhost:4567/Vector-and-CopyOnWriteArrayList)
+    - [Vector & CopyOnWriteArrayList](http://localhost:4567/Vector-and-CopyOnWriteArrayList)
   - ##### Set
-    - ###### [CopyOnWriteArraySet](http://localhost:4567/create/CopyOnWriteArraySet)
+    - [CopyOnWriteArraySet](http://localhost:4567/create/CopyOnWriteArraySet)
   - ##### Map
-    - ###### [HashTable & ConcurrentHashMap](http://localhost:4567/ConcurrentHashMap)
+    - [HashTable & ConcurrentHashMap](http://localhost:4567/ConcurrentHashMap)
   - ##### Queue
-    - ###### [ConcurrentLinkedQueue](http://localhost:4567/CurrentQueue)
-    - ###### [阻塞队列](http://localhost:4567/queue)
+    - [ConcurrentLinkedQueue](http://localhost:4567/CurrentQueue)
+    - [阻塞队列](http://localhost:4567/queue)
 - #### 并发-控制方法
   - ##### 内部锁 
-    - ###### [volatile](http://localhost:4567/volatile) 
-    - ###### [synchronized]() 
+    - [volatile](http://localhost:4567/volatile) 
+    - [synchronized]() 
   - ##### 重入锁
   - ##### 读写锁
   - ##### 信号量
