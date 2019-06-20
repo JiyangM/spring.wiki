@@ -84,7 +84,7 @@
     - [阻塞队列](http://github.com/JiyangM/spring/wiki/queue)
   - ##### Other
     - ###### 同步结构
-      - [CountDownLatch]()
+      - [CountDownLatch](https://github.com/JiyangM/spring/wiki/CountDownLatch)
       - [CyclicBarrier]()
       - [Semaphore]()
     - ###### 安全的容器
