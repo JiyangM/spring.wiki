@@ -69,8 +69,6 @@
     - [原子性](http://github.com/JiyangM/spring/wiki/automic)
     - [可见性](http://github.com/JiyangM/spring/wiki/see)
     - [有序性](http://github.com/JiyangM/spring/wiki/order)
-- #### 并发框架
-    - [Executors](http://github.com/JiyangM/spring/wiki/Executors)
 
 - #### 并发-数据结构
   - ##### List
@@ -95,7 +93,7 @@
       - [ArrayBlockingQueue]()
       - [SynchorousQueue ]()
       - [PriorityBlockingQueue ]()
-    - ###### Executor 
+    - ###### [Executor](https://github.com/JiyangM/spring/wiki/Executors) 
 
 
 - #### 并发-控制方法
