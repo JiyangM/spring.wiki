@@ -85,7 +85,8 @@
 - #### 并发-控制方法
   - ##### 锁
     - ###### [乐观锁 VS 悲观锁](https://github.com/JiyangM/spring/wiki/%E4%B9%90%E8%A7%82%E9%94%81vs%E6%82%B2%E8%A7%82%E9%94%81)
-    - ###### [公平锁 VS 非公平锁]()
+    - ###### [公平锁 VS 非公平锁](https://github.com/JiyangM/spring/wiki/%E5%85%AC%E5%B9%B3%E9%94%81vs-%E9%9D%9E%E5%85%AC%E5%B9%B3%E9%94%81)
+    - ###### [可重入锁 VS 非可重入锁]()
     - ###### 内部锁 
       - [volatile](http://github.com/JiyangM/spring/wiki/volatile) 
       - [synchronized](http://github.com/JiyangM/spring/wiki/synchronized) 
