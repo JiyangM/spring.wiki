@@ -115,6 +115,6 @@
  - #### Spring Cloud Config(配置中心)
  - #### Spring Cloud Sleuth(服务追踪)
  - #### actuator(监控监测监控)
- - #### spring boot 注解
+ - #### [spring boot](https://segmentfault.com/a/1190000016686735)
    - ##### @SpringBootApplication
    - ##### @EnableCaching、@EnableRetry、@EnableAsync
