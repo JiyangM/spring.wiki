@@ -86,7 +86,7 @@
     - ###### 同步结构
       - [CountDownLatch](https://github.com/JiyangM/spring/wiki/CountDownLatch)
       - [CyclicBarrier](https://github.com/JiyangM/spring/wiki/CyclicBarrier)
-      - [Semaphore]()
+      - [Semaphore](https://github.com/JiyangM/spring/wiki/Semaphore)
     - ###### 安全的容器
       - [ConcurrentHashMap]()
       - [ConcunrrentSkipListMap]()
