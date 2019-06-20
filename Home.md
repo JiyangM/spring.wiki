@@ -112,3 +112,7 @@
     - ###### [ThreadLocal]()
 ## 分布式
  - #### [分布式锁](https://github.com/JiyangM/spring/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81)
+ - #### [Spring Cloud Config]()
+ - #### [Eureka](服务注册中心)
+ - #### [zuul]()
+ - #### [Retrofit]()
