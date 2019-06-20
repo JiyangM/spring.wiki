@@ -83,7 +83,7 @@
     - [ConcurrentLinkedQueue](http://github.com/JiyangM/spring/wiki/CurrentQueue)
     - [阻塞队列](http://github.com/JiyangM/spring/wiki/queue)
   - ##### Other
-    - ###### 同步结构
+    - ###### 并发工具
       - [CountDownLatch](https://github.com/JiyangM/spring/wiki/CountDownLatch)
       - [CyclicBarrier](https://github.com/JiyangM/spring/wiki/CyclicBarrier)
       - [Semaphore](https://github.com/JiyangM/spring/wiki/Semaphore)
