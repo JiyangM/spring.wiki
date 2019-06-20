@@ -121,4 +121,4 @@
 ---
 
 ## redis
- - #### [为什么快]()
+ - #### [为什么快](https://github.com/JiyangM/spring/wiki/redis-fast)
