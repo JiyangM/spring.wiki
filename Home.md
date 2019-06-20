@@ -118,3 +118,7 @@
  - #### [spring boot](https://segmentfault.com/a/1190000016686735)
    - ##### @SpringBootApplication
    - ##### @EnableCaching、@EnableRetry、@EnableAsync
+---
+
+## redis
+ - #### [为什么快]()
