@@ -112,7 +112,9 @@
     - ###### [ThreadLocal]()
 ## 分布式
  - #### [分布式锁](https://github.com/JiyangM/spring/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81)
- - #### [Spring Cloud Config]()
- - #### [Eureka](服务注册中心)
- - #### [zuul]()
- - #### [Retrofit]()
+ - #### Spring Cloud Config(配置中心)
+ - #### Spring Cloud Sleuth(服务追踪)
+ - #### actuator(监控监测监控)
+ - #### spring boot 注解
+   - ##### @SpringBootApplication
+   - ##### @EnableCaching、@EnableRetry、@EnableAsync
