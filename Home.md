@@ -11,7 +11,7 @@
   - [PropertySource](https://github.com/JiyangM/spring/wiki/PropertySource)
   - [PropertyResolver](https://github.com/JiyangM/spring/wiki/PropertyResolver)
 
-- [Environmen](http://localhost:4567/management)
+- [Environmen](http://github.com/JiyangM/spring/wiki/management)
 
 
 - [Converter 类型转换器](https://github.com/JiyangM/spring/wiki/Converter)
@@ -42,52 +42,52 @@
 ## JDK
 - #### lang
   - ###### package
-    - [annoation](http://localhost:4567/lang-dot-annoation)
-    - [invoke](http://localhost:4567/invoke)
-    - [management](http://localhost:4567/management)
-    - [ref](http://localhost:4567/ref)
+    - [annoation](http://github.com/JiyangM/spring/wiki/lang-dot-annoation)
+    - [invoke](http://github.com/JiyangM/spring/wiki/invoke)
+    - [management](http://github.com/JiyangM/spring/wiki/management)
+    - [ref](http://github.com/JiyangM/spring/wiki/ref)
   - ###### interface
-    - [Appendable](http://localhost:4567/Appendable)
-    - [AutoCloseable](http://localhost:4567/AutoCloseable)
-    - [Runnable](http://localhost:4567/Runnable)
-    - [Thread](http://localhost:4567/Thread)
+    - [Appendable](http://github.com/JiyangM/spring/wiki/Appendable)
+    - [AutoCloseable](http://github.com/JiyangM/spring/wiki/AutoCloseable)
+    - [Runnable](http://github.com/JiyangM/spring/wiki/Runnable)
+    - [Thread](http://github.com/JiyangM/spring/wiki/Thread)
 - #### nio
 - #### beans
-  - [@Transient](http://localhost:4567/Transient)
+  - [@Transient](http://github.com/JiyangM/spring/wiki/Transient)
 - #### util
-  - [WeakHashMap](http://localhost:4567/WeakHashMap)
+  - [WeakHashMap](http://github.com/JiyangM/spring/wiki/WeakHashMap)
   - ##### 集合
-    - [List](http://localhost:4567/List)
+    - [List](http://github.com/JiyangM/spring/wiki/List)
 
 ## Design Patterns
 
-- #### [单例](http://localhost:4567/Dan-Li)
+- #### [单例](http://github.com/JiyangM/spring/wiki/Dan-Li)
 
 
 ## concurrent
 - #### 并发编程-重要性质
-    - [原子性](http://localhost:4567/automic)
-    - [可见性](http://localhost:4567/see)
-    - [有序性](http://localhost:4567/order)
+    - [原子性](http://github.com/JiyangM/spring/wiki/automic)
+    - [可见性](http://github.com/JiyangM/spring/wiki/see)
+    - [有序性](http://github.com/JiyangM/spring/wiki/order)
 - #### 并发框架
-    - [Executors](http://localhost:4567/Executors)
+    - [Executors](http://github.com/JiyangM/spring/wiki/Executors)
 
 - #### 并发-数据结构
   - ##### List
-    - [Vector & CopyOnWriteArrayList](http://localhost:4567/Vector-and-CopyOnWriteArrayList)
+    - [Vector & CopyOnWriteArrayList](http://github.com/JiyangM/spring/wiki/Vector-and-CopyOnWriteArrayList)
   - ##### Set
-    - [CopyOnWriteArraySet](http://localhost:4567/create/CopyOnWriteArraySet)
+    - [CopyOnWriteArraySet](http://github.com/JiyangM/spring/wiki/create/CopyOnWriteArraySet)
   - ##### Map
-    - [HashTable & ConcurrentHashMap](http://localhost:4567/ConcurrentHashMap)
+    - [HashTable & ConcurrentHashMap](http://github.com/JiyangM/spring/wiki/ConcurrentHashMap)
   - ##### Queue
-    - [ConcurrentLinkedQueue](http://localhost:4567/CurrentQueue)
-    - [阻塞队列](http://localhost:4567/queue)
+    - [ConcurrentLinkedQueue](http://github.com/JiyangM/spring/wiki/CurrentQueue)
+    - [阻塞队列](http://github.com/JiyangM/spring/wiki/queue)
 - #### 并发-控制方法
   - ##### 内部锁 
-    - [volatile](http://localhost:4567/volatile) 
-    - [synchronized](http://localhost:4567/synchronized) 
+    - [volatile](http://github.com/JiyangM/spring/wiki/volatile) 
+    - [synchronized](http://github.com/JiyangM/spring/wiki/synchronized) 
   - ##### 重入锁
-    - [ReentrantLock & synchronized](http://localhost:4567/ReentrantLock)
+    - [ReentrantLock & synchronized](http://github.com/JiyangM/spring/wiki/ReentrantLock)
   - ##### 读写锁
-    - [ReentrantReadWriteLock](http://localhost:4567/ReentrantReadWriteLock)
+    - [ReentrantReadWriteLock](http://github.com/JiyangM/spring/wiki/ReentrantReadWriteLock)
   - ##### [ThreadLocal]()
