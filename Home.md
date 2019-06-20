@@ -111,4 +111,4 @@
       - [ReentrantReadWriteLock](http://github.com/JiyangM/spring/wiki/ReentrantReadWriteLock)
     - ###### [ThreadLocal]()
 ## 分布式
- - #### [分布式锁](http://github.com/JiyangM/spring/wiki/Dan-Li)
+ - #### [分布式锁](https://github.com/JiyangM/spring/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81)
