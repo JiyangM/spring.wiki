@@ -83,11 +83,12 @@
     - [ConcurrentLinkedQueue](http://github.com/JiyangM/spring/wiki/CurrentQueue)
     - [阻塞队列](http://github.com/JiyangM/spring/wiki/queue)
 - #### 并发-控制方法
-  - ##### 内部锁 
-    - [volatile](http://github.com/JiyangM/spring/wiki/volatile) 
-    - [synchronized](http://github.com/JiyangM/spring/wiki/synchronized) 
-  - ##### 重入锁
-    - [ReentrantLock & synchronized](http://github.com/JiyangM/spring/wiki/ReentrantLock)
-  - ##### 读写锁
-    - [ReentrantReadWriteLock](http://github.com/JiyangM/spring/wiki/ReentrantReadWriteLock)
-  - ##### [ThreadLocal]()
+  - ##### 锁
+    - ###### 内部锁 
+      - [volatile](http://github.com/JiyangM/spring/wiki/volatile) 
+      - [synchronized](http://github.com/JiyangM/spring/wiki/synchronized) 
+    - ###### 重入锁
+      - [ReentrantLock & synchronized](http://github.com/JiyangM/spring/wiki/ReentrantLock)
+    - ###### 读写锁
+      - [ReentrantReadWriteLock](http://github.com/JiyangM/spring/wiki/ReentrantReadWriteLock)
+    - ###### [ThreadLocal]()
