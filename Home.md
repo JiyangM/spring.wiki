@@ -82,6 +82,22 @@
   - ##### Queue
     - [ConcurrentLinkedQueue](http://github.com/JiyangM/spring/wiki/CurrentQueue)
     - [阻塞队列](http://github.com/JiyangM/spring/wiki/queue)
+  - ##### Other
+    - ###### 同步结构
+      - [CountDownLatch]()
+      - [CyclicBarrier]()
+      - [Semaphore]()
+    - ###### 安全的容器
+      - [ConcurrentHashMap]()
+      - [ConcunrrentSkipListMap]()
+      - [CopyOnWriteArrayList ]()
+    - ###### 并发队列
+      - [ArrayBlockingQueue]()
+      - [SynchorousQueue ]()
+      - [PriorityBlockingQueue ]()
+    - ###### Executor 
+
+
 - #### 并发-控制方法
   - ##### 锁
     - ###### [乐观锁 VS 悲观锁](https://github.com/JiyangM/spring/wiki/%E4%B9%90%E8%A7%82%E9%94%81vs%E6%82%B2%E8%A7%82%E9%94%81)
