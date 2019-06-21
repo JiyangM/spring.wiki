@@ -38,7 +38,7 @@
   - [ObjectUtils](https://github.com/JiyangM/spring/wiki/ObjectUtils)💡
   - [CollectionUtils]()💡
   
-
+<!--
 ## JDK
 - #### lang
   - ###### package
@@ -58,6 +58,7 @@
   - [WeakHashMap](http://github.com/JiyangM/spring/wiki/WeakHashMap)
   - ##### 集合
     - [List](http://github.com/JiyangM/spring/wiki/List)
+-->
 
 ## Design Patterns
 
