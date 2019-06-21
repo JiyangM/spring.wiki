@@ -130,7 +130,7 @@
 ## [mysql](https://github.com/CyC2018/CS-Notes/blob/master/notes/MySQL.md)
   - #### [索引]()
   - #### [引擎]()
-  - #### [锁]()
+  - #### [锁](https://blog.csdn.net/mysteryhaohao/article/details/51669741)
   - #### [查询性能优化]()
 
 
