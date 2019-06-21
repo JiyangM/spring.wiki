@@ -127,3 +127,6 @@
  - #### [缓存击穿问题](https://github.com/JiyangM/spring/wiki/%E7%BC%93%E5%AD%98%E7%A9%BF%E9%80%8F)
  - #### [并发竞争key]()
 
+---
+
+## kafka
