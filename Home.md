@@ -122,3 +122,4 @@
 
 ## redis
  - #### [为什么快](https://github.com/JiyangM/spring/wiki/redis-fast)
+ - #### [同数据库数据一致性问题](https://github.com/JiyangM/spring/wiki/redis-fast)
