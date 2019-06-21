@@ -123,7 +123,7 @@
 ## redis
  - #### [为什么快](https://github.com/JiyangM/spring/wiki/redis-fast)
  - #### [同数据库数据一致性问题](https://github.com/JiyangM/spring/wiki/redis%E6%95%B0%E6%8D%AE%E4%B8%80%E8%87%B4%E6%80%A7%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
- - #### [缓存雪崩问题]()
+ - #### [缓存雪崩问题](https://github.com/JiyangM/spring/wiki/%E7%BC%93%E5%AD%98%E9%9B%AA%E5%B4%A9)
  - #### [缓存击穿问题]()
  - #### [缓存击穿问题]()
 
