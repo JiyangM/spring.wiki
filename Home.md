@@ -127,7 +127,13 @@
  - #### [缓存击穿问题](https://github.com/JiyangM/spring/wiki/%E7%BC%93%E5%AD%98%E7%A9%BF%E9%80%8F)
  - #### [并发竞争key]()
 
+## [mysql](https://github.com/CyC2018/CS-Notes/blob/master/notes/MySQL.md)
+  - #### [索引]()
+  - #### [引擎]()
+  - #### [锁]()
+  - #### [查询性能优化]()
+
 
 ## [kafka](https://blog.csdn.net/qq_21989939/article/details/92821948)
 
-## [Zookeeper](https://blog.csdn.net/qq_21989939/article/details/92821948)
+## [zookeeper](https://blog.csdn.net/qq_21989939/article/details/92821948)
