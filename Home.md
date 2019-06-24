@@ -128,6 +128,7 @@
  - #### [并发竞争key](https://github.com/JiyangM/spring/wiki/redis%E7%9A%84%E5%B9%B6%E5%8F%91%E7%AB%9E%E4%BA%89key)
  - #### [Pipeline](https://blog.csdn.net/u011489043/article/details/78769428)
  - #### [集群](https://github.com/JiyangM/spring/wiki/redis-%E9%9B%86%E7%BE%A4)
+ - #### [持久化](http://shanks.leanote.com/post/Untitled-55ca439338f41148cd000759-22)
 
 
 ## [mysql](https://github.com/CyC2018/CS-Notes/blob/master/notes/MySQL.md)
