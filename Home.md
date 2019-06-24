@@ -127,7 +127,7 @@
  - #### [缓存击穿问题](https://github.com/JiyangM/spring/wiki/%E7%BC%93%E5%AD%98%E7%A9%BF%E9%80%8F)
  - #### [并发竞争key](https://github.com/JiyangM/spring/wiki/redis%E7%9A%84%E5%B9%B6%E5%8F%91%E7%AB%9E%E4%BA%89key)
  - #### [Pipeline](https://blog.csdn.net/u011489043/article/details/78769428)
- - #### [集群](https://blog.csdn.net/u011489043/article/details/78769428)
+ - #### [集群](https://github.com/JiyangM/spring/wiki/redis-%E9%9B%86%E7%BE%A4)
 
 
 ## [mysql](https://github.com/CyC2018/CS-Notes/blob/master/notes/MySQL.md)
