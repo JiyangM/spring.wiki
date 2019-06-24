@@ -120,12 +120,13 @@
    - ##### @SpringBootApplication
    - ##### @EnableCaching、@EnableRetry、@EnableAsync
 
-## redis
+## [redis](https://zhuanlan.zhihu.com/p/32540678)
  - #### [为什么快](https://github.com/JiyangM/spring/wiki/redis-fast)
  - #### [同数据库数据一致性问题](https://github.com/JiyangM/spring/wiki/redis%E6%95%B0%E6%8D%AE%E4%B8%80%E8%87%B4%E6%80%A7%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
  - #### [缓存雪崩问题](https://github.com/JiyangM/spring/wiki/%E7%BC%93%E5%AD%98%E9%9B%AA%E5%B4%A9)
  - #### [缓存击穿问题](https://github.com/JiyangM/spring/wiki/%E7%BC%93%E5%AD%98%E7%A9%BF%E9%80%8F)
  - #### [并发竞争key](https://github.com/JiyangM/spring/wiki/redis%E7%9A%84%E5%B9%B6%E5%8F%91%E7%AB%9E%E4%BA%89key)
+ - #### [Pipeline](https://blog.csdn.net/u011489043/article/details/78769428)
 
 ## [mysql](https://github.com/CyC2018/CS-Notes/blob/master/notes/MySQL.md)
   - #### [索引]()
