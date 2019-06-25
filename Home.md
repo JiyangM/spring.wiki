@@ -131,7 +131,7 @@
  - #### [持久化](http://shanks.leanote.com/post/Untitled-55ca439338f41148cd000759-22)
  - #### [高级](https://github.com/JiyangM/spring/wiki/redis-%E9%AB%98%E7%BA%A7)
 
-
+## [guava cache](https://blog.csdn.net/weixin_41835916/article/details/81907022)
 
 ## [mysql](https://github.com/CyC2018/CS-Notes/blob/master/notes/MySQL.md)
   - #### [索引]()
