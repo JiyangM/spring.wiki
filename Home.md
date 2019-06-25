@@ -129,7 +129,7 @@
  - #### [Pipeline](https://blog.csdn.net/u011489043/article/details/78769428)
  - #### [集群](https://github.com/JiyangM/spring/wiki/redis-%E9%9B%86%E7%BE%A4)
  - #### [持久化](http://shanks.leanote.com/post/Untitled-55ca439338f41148cd000759-22)
- - #### [高级](http://shanks.leanote.com/post/Untitled-55ca439338f41148cd000759-22)
+ - #### [高级](https://github.com/JiyangM/spring/wiki/redis-%E9%AB%98%E7%BA%A7)
 
 
 
