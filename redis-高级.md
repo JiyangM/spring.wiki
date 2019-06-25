@@ -85,3 +85,9 @@ http://blog.huangz.me/diary/2015/redis-geo.html
         }
 ```
 
+---
+### RedisSearch
+
+RediSearch是一个高性能的全文搜索引擎，可作为一个Redis Module 运行在Redis上，是由RedisLabs团队开发的。
+
+
