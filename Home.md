@@ -139,6 +139,7 @@
   - #### [锁](https://blog.csdn.net/mysteryhaohao/article/details/51669741)
   - #### [查询性能优化]()
   - #### [触发器](https://juejin.im/entry/5b57ec015188251aa8292a69#comment)
+  - #### [innodb引擎的特性]()
 
 ## [mybatis](https://blog.csdn.net/eaphyy/article/details/71190441)
 
