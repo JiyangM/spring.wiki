@@ -31,4 +31,13 @@ http://www.10tiao.com/html/674/201712/2656596293/3.html
 
 https://juejin.im/post/5c43f695e51d455221611728
 
+---
+### HyperLogLog 
+
+#### 场景:统计计数功能
+
+pfadd、pfcount、pfmerge 
+
+参考
+http://jinguoxing.github.io/redis/2018/10/10/redis-HyperLogLog/
 
