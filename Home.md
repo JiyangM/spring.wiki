@@ -134,7 +134,7 @@
 ## [guava cache](https://blog.csdn.net/weixin_41835916/article/details/81907022)
 
 ## [mysql](https://github.com/CyC2018/CS-Notes/blob/master/notes/MySQL.md)
-  - #### [索引]()
+  - #### [索引](https://blog.csdn.net/jeffrey11223/article/details/78997941)
   - #### [引擎]()
   - #### [锁](https://blog.csdn.net/mysteryhaohao/article/details/51669741)
   - #### [查询性能优化]()
