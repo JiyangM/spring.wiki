@@ -34,10 +34,28 @@ https://juejin.im/post/5c43f695e51d455221611728
 ---
 ### HyperLogLog 
 
-#### 场景:统计计数功能
+#### 场景:可以去重、计数
 
 pfadd、pfcount、pfmerge 
 
 参考
 http://jinguoxing.github.io/redis/2018/10/10/redis-HyperLogLog/
 
+---
+
+### Geo
+
+#### 场景:将用户给定的地理位置信息储存起来， 并对这些信息进行操作。
+
+摇一摇、查找附近的人
+
+参考
+http://blog.huangz.me/diary/2015/redis-geo.html
+
+---
+### Pub/Sub
+“发布/订阅”在redis中，被设计的非常轻量级和简洁，它做到了消息的“发布”和“订阅”的基本能力;但是尚未提供关于消息的持久化等各种企业级的特性。
+
+- 一个Redis client发布消息,其他多个redis client订阅消息,发布的消息“即发即失”,
+- redis不会持久保存发布的消息;
+- 消息订阅者也将只能得到订阅之后的消息,通道中此前的消息将无从获得。
