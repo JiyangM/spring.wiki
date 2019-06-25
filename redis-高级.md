@@ -59,3 +59,29 @@ http://blog.huangz.me/diary/2015/redis-geo.html
 - 一个Redis client发布消息,其他多个redis client订阅消息,发布的消息“即发即失”,
 - redis不会持久保存发布的消息;
 - 消息订阅者也将只能得到订阅之后的消息,通道中此前的消息将无从获得。
+
+--- 
+
+### 分布式锁
+#### 场景： 投标 、分布式环境数据一致性解决方案
+
+```java
+ Jedis jedis = jedisPool.getResource();
+        JedisLock lock = new JedisLock(jedis, LOCK_USER_VIP_INFO_INIT + userId);
+        try {
+            boolean acquire = lock.acquire();
+            // do something
+            if (!acquire)
+                throw new LongDaiException("获取锁失败!");
+
+            return upgradeLevel(userId);
+
+        } catch (InterruptedException e) {
+            log.error(e.getMessage(), e);
+        } finally {
+            //业务最后释放锁
+            lock.release();
+            jedisPool.returnResource(jedis);
+        }
+```
+
