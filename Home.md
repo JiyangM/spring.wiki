@@ -1,6 +1,6 @@
-## [容器](https://github.com/JiyangM/spring/wiki/%E5%AE%B9%E5%99%A8)
+## [容器💡](https://github.com/JiyangM/spring/wiki/%E5%AE%B9%E5%99%A8)
 
-## [jvm](https://github.com/JiyangM/spring/wiki/jvm)
+## [jvm💡](https://github.com/JiyangM/spring/wiki/jvm)
 
 
 
@@ -31,7 +31,7 @@
 - #### [单例](http://github.com/JiyangM/spring/wiki/Dan-Li)
 
 
-## concurrent
+## concurrent💡
 - #### 并发编程-重要性质
     - [原子性](http://github.com/JiyangM/spring/wiki/automic)
     - [可见性](http://github.com/JiyangM/spring/wiki/see)
@@ -86,7 +86,7 @@
    - ##### @SpringBootApplication
    - ##### @EnableCaching、@EnableRetry、@EnableAsync
 
-## [redis](https://zhuanlan.zhihu.com/p/32540678)
+## [redis💡](https://zhuanlan.zhihu.com/p/32540678)
  - #### [为什么快](https://github.com/JiyangM/spring/wiki/redis-fast)
  - #### [同数据库数据一致性问题](https://github.com/JiyangM/spring/wiki/redis%E6%95%B0%E6%8D%AE%E4%B8%80%E8%87%B4%E6%80%A7%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
  - #### [缓存雪崩问题](https://github.com/JiyangM/spring/wiki/%E7%BC%93%E5%AD%98%E9%9B%AA%E5%B4%A9)
@@ -97,9 +97,9 @@
  - #### [持久化](http://shanks.leanote.com/post/Untitled-55ca439338f41148cd000759-22)
  - #### [高级](https://github.com/JiyangM/spring/wiki/redis-%E9%AB%98%E7%BA%A7)
 
-## [guava cache](https://blog.csdn.net/weixin_41835916/article/details/81907022)
+## [guava cache💡](https://blog.csdn.net/weixin_41835916/article/details/81907022)
 
-## [mysql](https://github.com/JiyangM/spring/wiki/mysql)
+## [mysql💡](https://github.com/JiyangM/spring/wiki/mysql)
   - #### [索引](https://github.com/JiyangM/spring/wiki/mysql-%E7%B4%A2%E5%BC%95)
   - #### [引擎]()
   - #### [锁](https://blog.csdn.net/mysteryhaohao/article/details/51669741)
