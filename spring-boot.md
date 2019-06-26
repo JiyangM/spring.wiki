@@ -121,7 +121,8 @@ bootstrap 配置文件有以下几个应用场景。
 ### Spring Boot 的配置文件有哪几种格式？它们有什么区别？
 
 .properties 和 .yml，它们的区别主要是书写格式不同。 
-另外，.yml 格式不支持 @PropertySource 注解导入配置。可以使用@Value注解或者将同一组类型的配置属性映射成一个类然后使用@ConfigurationPropeerties来实现。
+另外，**.yml 格式不支持 @PropertySource 注解导入配置**。可以使用@Value注解或者将同一组类型的配置属性映射成一个类然后使用@ConfigurationPropeerties来实现。
+**.yml支持数组。**
 
 ---
 
@@ -148,6 +149,13 @@ bootstrap 配置文件有以下几个应用场景。
 如果想从自己的starter种读取应用的starter工程的配置，只需要在入口类上加上如下注解即可：
 @EnableConfigurationProperties(MyProperties.class)
 
+
+---
+### Spring Boot 中的 starter 到底是什么 ?
+
+这个 Starter 并非什么新的技术点，基本上还是基于 Spring 已有功能来实现的。首先它提供了一个自动化配置类，一般命名为 XXXAutoConfiguration ，在这个配置类中通过条件注解来决定一个配置是否生效（条件注解就是 Spring 中原本就有的），然后它还会提供一系列的默认配置，也允许开发者根据实际情况自定义相关配置，然后通过类型安全的属性注入将这些配置属性注入进来，新注入的属性会代替掉默认属性。正因为如此，很多第三方框架，我们只需要引入依赖就可以直接使用了。
+
+当然，开发者也可以自定义 Starter，自定义 Starter 可以参考：徒手撸一个 Spring Boot 中的 Starter ，解密自动化配置黑魔法！。
 
 ---
 
@@ -237,5 +245,20 @@ public class HelloworldAutoConfiguration {
 org.springframework.boot.autoconfigure.EnableAutoConfiguration=com.objcoding.starters.helloworld.Hello
 ```
 
+---
 
+### spring-boot-start-patent
+
+我一直在用的是maven，而且使用maven有些优势–spring-boot-starter-parent，这个部件是maven独有的。
+
+这次我们从这里开始学习。
+
+Maven的用户可以通过继承spring-boot-starter-parent项目来获得一些合理的默认配置。这个parent提供了以下特性：
+
+- 默认使用Java 8
+- 使用UTF-8编码
+- 一个引用管理的功能，在dependencies里的部分配置可以不用填写version信息，这些version信息会从spring-boot-dependencies里得到继承。
+- 识别过来资源过滤（Sensible resource filtering.）
+- 识别插件的配置（Sensible plugin configuration (exec plugin, surefire, Git commit ID, shade).）
+- 能够识别application.properties和application.yml类型的文件，同时也能支持profile-specific类型的文件（如： application-foo.properties and application-foo.yml，这个功能可以更好的配置不同生产环境下的配置文件)。
 
