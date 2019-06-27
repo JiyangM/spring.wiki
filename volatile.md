@@ -44,6 +44,7 @@ _参考《java高并发编程详解》_
 
 - 顺序性 参考《顺序性原则》。
 
-https://juejin.im/post/5a2b53b7f265da432a7b821c
+可以用volatile的地方：对一个变量，更新其值的时候不依赖于当前值，且该变量不会和其他一起构成一个不可变条件。
 
 https://juejin.im/post/5a2b53b7f265da432a7b821c
+
