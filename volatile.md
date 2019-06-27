@@ -43,3 +43,7 @@ _参考《java高并发编程详解》_
 
 
 - 顺序性 参考《顺序性原则》。
+
+https://juejin.im/post/5a2b53b7f265da432a7b821c
+
+https://juejin.im/post/5a2b53b7f265da432a7b821c
