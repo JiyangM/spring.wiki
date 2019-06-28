@@ -81,7 +81,7 @@ https://juejin.im/post/59db31c16fb9a00a4843dc36
 
 ### 使用：
 
-小程序案例，用户请求安全认证，拦截器继承HandlerInterceptorAdapter,preHandle中做自动登录，并把登录后的信息手机号、openid存在ThreadLocal,提供get方法从ThreadLocal中取值，提供 remove方法清除当前线程的threadLoacl变量，防止内存 泄露。
+小程序案例，用户请求安全认证，拦截器继承HandlerInterceptorAdapter,preHandle中做自动登录，并把登录后的信息手机号、openid存在ThreadLocal,提供get方法从ThreadLocal中取值，提供 remove方法清除当前线程的threadLoacl变量，防止内存 泄露。get方法的主要调用时机是在controller中可以直接获取手机号码
 ```java
 public class AuthHandlerInterceptor extends HandlerInterceptorAdapter {
     private AuthHandler authHandler;
