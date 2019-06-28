@@ -57,6 +57,6 @@ _参考《java高并发编程详解》_
 
 ### AtomicLong来说，它既解决了上述的volatile的原子性没有保证的问题，又具有可见性。它是如何做到的？当然就是上文《非阻塞同步算法与CAS(Compare and Swap)无锁算法》提到的CAS（比较并交换）指令。
 
-
+https://www.cnblogs.com/xrq730/p/7048693.html
 https://juejin.im/post/5a2b53b7f265da432a7b821c
 
