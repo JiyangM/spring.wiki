@@ -75,6 +75,65 @@ public void set(T value) {
 ### ThreadLocal 导致的内存泄露问题
 
 https://blog.csdn.net/xiaolyuh123/article/details/79869659
-
-
 https://juejin.im/post/59db31c16fb9a00a4843dc36
+
+---
+
+### 使用：
+
+小程序案例，用户请求安全认证，拦截器继承HandlerInterceptorAdapter,preHandle中做自动登录，并把登录后的信息手机号、openid存在ThreadLocal,提供get方法从ThreadLocal中取值，提供 remove方法清除当前线程的threadLoacl变量，防止内存 泄露。
+```java
+public class AuthHandlerInterceptor extends HandlerInterceptorAdapter {
+    private AuthHandler authHandler;
+
+    public AuthHandlerInterceptor(AuthHandler authHandler) {
+        this.authHandler = authHandler;
+    }
+
+    @Override
+    public boolean preHandle(HttpServletRequest request, HttpServletResponse response, Object handler) throws Exception {
+        if (!(handler instanceof HandlerMethod)) {
+            return true;
+        }
+
+
+        HandlerMethod handlerMethod = (HandlerMethod) handler;
+        AssertAuth assertAuth = AnnotationUtils.findAnnotation(handlerMethod.getMethod(), AssertAuth.class);
+        if (assertAuth == null) {
+            return true;
+        }
+
+        boolean autoLogin = authHandler.autoLogin(request);
+        if (!autoLogin) {
+            throw new InvalidAuthException();
+        }
+
+        return true;
+    }
+
+    @Override
+    public void afterCompletion(HttpServletRequest request, HttpServletResponse response, Object handler, Exception ex) throws Exception {
+        SecurityContextHolder.clearContext();
+    }
+}
+
+```
+
+```java
+public class SecurityContextHolder {
+    private static final ThreadLocal<SecurityContext> contextHolder = new ThreadLocal<SecurityContext>();
+
+    public static void setContext(SecurityContext context) {
+        Verify.notNull(context, "Only non-null SecurityContext instances are permitted");
+        contextHolder.set(context);
+    }
+
+    public static SecurityContext getContext() {
+        return contextHolder.get();
+    }
+
+    public static void clearContext() {
+        contextHolder.remove();
+    }
+}
+```
