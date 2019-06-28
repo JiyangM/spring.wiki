@@ -72,5 +72,9 @@ public void set(T value) {
 ```
 
 
+### ThreadLocal 导致的内存泄露问题
+
+https://blog.csdn.net/xiaolyuh123/article/details/79869659
+
 
 https://juejin.im/post/59db31c16fb9a00a4843dc36
