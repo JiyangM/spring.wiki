@@ -114,7 +114,7 @@
 
 ## [💡kafka](https://blog.csdn.net/qq_21989939/article/details/92821948)
 
-## [💡hadoop](https://blog.csdn.net/qq_21989939/article/details/92821948)
+## [💡hadoop](https://github.com/JiyangM/spring/wiki/hadoop)
 
 
 <!--
