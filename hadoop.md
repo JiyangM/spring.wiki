@@ -73,13 +73,42 @@
 ---
 ### Mapreduce shuffle
 
-#### MapReduce简介
-在Hadoop MapReduce中，框架会确保reduce收到的输入数据是根据key排序过的。数据从Mapper输出到Reducer接收，是一个很复杂的过程，框架处理了所有问题，并提供了很多配置项及扩展点。一个MapReduce的大致数据流如下图：
+shuffle是MR处理流程中的一个过程，它的每一个处理步骤是分散在各个map task和reduce task节点上完成的，整体来看，分为3个操作：
+
+- 1、分区partition
+- 2、Sort根据key排序
+- 3、Combiner进行局部value的合并
+
+详细过程
+- 1、maptask收集我们的map()方法输出的kv对，放到内存缓冲区中
+- 2、从内存缓冲区不断溢出本地磁盘文件，可能会溢出多个文件
+- 3、多个溢出文件会被合并成大的溢出文件
+- 4、在溢出过程中，及合并的过程中，都要调用partitoner进行分组和针对key进行排序
+- 5、reducetask根据自己的分区号，去各个maptask机器上取相应的结果分区数据
+- 6、reducetask会取到同一个分区的来自不同maptask的结果文件，reducetask会将这些文件再进行合并（归并排序）
+- 7、合并成大文件后，shuffle的过程也就结束了，后面进入reducetask的逻辑运算过程（从文件中取出一个一个的键值对group，调用用户自定义的reduce()方法）
+
+Shuffle中的缓冲区大小会影响到mapreduce程序的执行效率，原则上说，缓冲区越大，磁盘io的次数越少，执行速度就越快 
+缓冲区的大小可以通过参数调整,  参数：io.sort.mb  默认100M）
 
 https://blog.csdn.net/bingduanlbd/article/details/51933914
 
 ### Mapreduce数据倾斜原因和解决方案
+https://blog.csdn.net/WYpersist/article/details/80213811
+https://blog.csdn.net/wypersist/article/details/79797075
 
+
+###  MAPREDUCE中的Combiner
+- combiner是MR程序中Mapper和Reducer之外的一种组件
+- combiner组件的父类就是Reducer
+- combiner和reducer的区别在于运行的位置：
+- Combiner是在每一个maptask所在的节点运行Reducer是接收全局所有Mapper的输出结果；
+- combiner的意义就是对每一个maptask的输出进行局部汇总，以减小网络传输量
+具体实现步骤：
+1、自定义一个combiner继承Reducer，重写reduce方法
+2、在job中设置：  job.setCombinerClass(CustomCombiner.class)
+- combiner能够应用的前提是不能影响最终的业务逻辑
+而且，combiner的输出kv应该跟reducer的输入kv类型要对应起来
 
 ---
 
