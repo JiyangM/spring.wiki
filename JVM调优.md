@@ -60,14 +60,8 @@
 
 - 2.排查gc: 特别是fgc情况下，各个分代内存情况。
 
-
-
-
-
-
-
-
-
-
+https://juejin.im/post/59f02f406fb9a0451869f01c
 
 https://juejin.im/post/59e6c1f26fb9a0451c397a8c
+
+https://blog.csdn.net/gyqjn/article/details/49848473
