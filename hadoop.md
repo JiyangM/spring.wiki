@@ -41,6 +41,12 @@
 - 6.Datanode会定期向Namenode汇报自身所保存的文件block信息，而namenode则会负责保持文件的副本数量
 - 7.HDFS的内部工作机制对客户端保持透明，客户端请求访问HDFS都是通过向namenode申请来进行
 
+### namenode对数据的管理采用了三种存储形式：
+- 内存元数据(NameSystem)
+- 磁盘元数据镜像文件
+- 数据操作日志文件（可通过日志运算出元数据）
+
+当客户端对hdfs中的文件进行新增或者修改操作，操作记录首先被记入edits日志文件中，当客户端操作成功后，相应的元数据会更新到内存meta.data中
 
 ### HDFS读写流程
 写详细步骤：
@@ -63,6 +69,17 @@
 - 2.就近挑选一台datanode服务器，请求建立输入流 。
 - 3.DataNode向输入流中中写数据，以packet为单位来校验。
 - 4.关闭输入流
+
+---
+### Mapreduce shuffle
+
+#### MapReduce简介
+在Hadoop MapReduce中，框架会确保reduce收到的输入数据是根据key排序过的。数据从Mapper输出到Reducer接收，是一个很复杂的过程，框架处理了所有问题，并提供了很多配置项及扩展点。一个MapReduce的大致数据流如下图：
+
+https://blog.csdn.net/bingduanlbd/article/details/51933914
+
+### Mapreduce数据倾斜原因和解决方案
+
 
 ---
 
