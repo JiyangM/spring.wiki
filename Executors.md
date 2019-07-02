@@ -297,7 +297,33 @@ QueueSize: 0
 
 对比CachedThreadPool、FixedThreadPool
 
-- #### FixedThreadPool设置了核心线程数和最大线程数并且使用LinkedBlockingDeque(无界的队列)，它的特点是：活跃的线程数量不超过设置值，新的任务不断的加入队列，可能会导致LinkedBlockingDeque的容量不断增大。
-- #### CachedThreadPool 可以无限的创建新的线程，使用SynchronousQueue没有容量的阻塞队列，新的任务提交时，需要等到SynchronousQueue中的线程移出，当没有可用线程时，则会创建新的线程。
+- #### FixedThreadPool设置了核心线程数和最大线程数并且使用LinkedBlockingDeque(无界的队列)，它的特点是：活跃的线程数量不超过设置值，新的任务不断的加入队列，可能会导致LinkedBlockingDeque的容量不断增大。corePoolSize和maximumPoolSize的大小是一样的。
+- #### CachedThreadPool 可以无限的创建新的线程，使用SynchronousQueue没有容量的阻塞队列，新的任务提交时，需要等到SynchronousQueue中的线程移出，当没有可用线程时，则会创建新的线程。当线程池大小超过了处理任务所需的线程，那么就会回收部分空闲（一般是60秒无执行）的线程。首先是无界的线程池，所以我们可以发现maximumPoolSize为big big
 
 
+---
+
+### 为什么要用线程池:
+
+1.减少了创建和销毁线程的次数，每个工作线程都可以被重复利用，可执行多个任务。
+
+2.可以根据系统的承受能力，调整线程池中工作线线程的数目，防止因为消耗过多的内存，而把服务器累趴下(每个线程需要大约1MB内存，线程开的越多，消耗的内存也就越大，最后死机)。
+
+### 线程池主要参数：
+
+- corePoolSize - 池中所保存的线程数，包括空闲线程。
+
+- maximumPoolSize-池中允许的最大线程数。
+
+- keepAliveTime - 当线程数大于核心时，此为终止前多余的空闲线程等待新任务的最长时间。
+
+- unit - keepAliveTime 参数的时间单位。
+
+- workQueue - 执行前用于保持任务的队列。此队列仅保持由 execute方法提交的 Runnable任务。
+
+
+### 如果运行的线程少于 corePoolSize，则 Executor始终首选添加新的线程，而不进行排队。（如果当前运行的线程小于corePoolSize，则任务根本不会存放，添加到queue中，而是直接抄家伙（thread）开始运行）
+
+如果运行的线程等于或多于 corePoolSize，则 Executor始终首选将请求加入队列，而不添加新的线程。
+
+如果无法将请求加入队列，则创建新的线程，除非创建此线程超出 maximumPoolSize，在这种情况下，任务将被拒绝。
