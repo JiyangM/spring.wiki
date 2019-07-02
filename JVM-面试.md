@@ -36,6 +36,9 @@ https://www.jianshu.com/p/54eb60cfa7bd
 
 重排序会产生问题，比如一个boolean类型的变量初始值是false，然后后面是一段业务逻辑，执行完后将boolean的值置为true，当指令重排序的时候可能会将业务顺序和变量赋值的顺序调整，这样的话就会有问题。
 
+volatile 保证了原子可见性和顺序性，实现参见：
+
+https://github.com/JiyangM/spring/wiki/volatile
 
 
 ### 内存屏障？
