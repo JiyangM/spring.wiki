@@ -116,6 +116,8 @@
 
 ## [💡kafka](https://blog.csdn.net/qq_21989939/article/details/92821948)
 
+## [💡flume](https://github.com/JiyangM/spring/wiki/flume)
+
 ## [💡hadoop](https://github.com/JiyangM/spring/wiki/hadoop)
 
 
