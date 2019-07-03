@@ -83,6 +83,7 @@ hadoop-env.sh  core-site.xml  hdfs-site.xml mapred-site.xml Slaves
 - 7.发送完成信号给NameNode。 
 （注：发送完成信号的时机取决于集群是强一致性还是最终一致性，强一致性则需要所有DataNode写完后才向NameNode汇报。最终一致性则其中任意一个DataNode写完后就能单独向NameNode汇报，HDFS一般情况下都是强调强一致性）
 
+关于pipline 是一种管道模式，我的理解是类似在redis 里面的pipline ，如果每次执行一条命令 需要这样的过程 请求数据 等待处理 返回结果 这样的来回操作很耗时 采用一种管道的概念一次发送多条命令 交给服务器去优化处理 最终将结果一次返回。
 
 读详细步骤：
 
