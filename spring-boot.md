@@ -262,3 +262,8 @@ Maven的用户可以通过继承spring-boot-starter-parent项目来获得一些�
 - 识别插件的配置（Sensible plugin configuration (exec plugin, surefire, Git commit ID, shade).）
 - 能够识别application.properties和application.yml类型的文件，同时也能支持profile-specific类型的文件（如： application-foo.properties and application-foo.yml，这个功能可以更好的配置不同生产环境下的配置文件)。
 
+---
+### Spring boot 自动装配
+
+https://juejin.im/post/5b679fbc5188251aad213110
+
