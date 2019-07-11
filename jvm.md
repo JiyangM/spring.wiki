@@ -42,3 +42,7 @@ https://time.geekbang.org/column/article/12134
 ### JVM 方法内联
 
 https://blog.csdn.net/u012834750/article/details/79488572
+
+###JVM 如何实现反射
+
+https://time.geekbang.org/column/article/12192
