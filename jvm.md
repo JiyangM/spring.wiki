@@ -46,3 +46,8 @@ https://blog.csdn.net/u012834750/article/details/79488572
 ###JVM 如何实现反射
 
 https://time.geekbang.org/column/article/12192
+
+
+### invokedynamic 方法句柄 lamda
+
+https://time.geekbang.org/column/article/12564
