@@ -479,3 +479,23 @@ https://www.jianshu.com/p/f68d6ef2dcf0
 ---
 
 ## Spring的原理(AOP IOC), AOP的原理 
+
+---
+
+### 分布式Session
+
+使用Redis集成Spring Session
+
+```
+<dependency>
+    <groupId>org.springframework.session</groupId>
+    <artifactId>spring-session-data-redis</artifactId>
+</dependency>
+```
+
+```
+@Configuration
+@EnableRedisHttpSession
+public class RedisSessionConfig {
+}
+```
