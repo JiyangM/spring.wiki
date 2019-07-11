@@ -34,3 +34,11 @@ http://www.javajs.cn/JVM%E4%B9%8B%E7%AC%A6%E5%8F%B7%E5%BC%95%E7%94%A8%E5%92%8C%E
 
 https://time.geekbang.org/column/article/12098
 
+
+### JVM 如何处理异常
+
+https://time.geekbang.org/column/article/12134
+
+### JVM 方法内联
+
+https://blog.csdn.net/u012834750/article/details/79488572
