@@ -470,3 +470,7 @@ Http会通过TCP建立起一个到服务器的连接通道，当本次请求需�
 
 参考
 https://www.jianshu.com/p/f68d6ef2dcf0
+
+---
+
+### HashMap的原理, 以及HashMap如何扩充bucket的大小 ？
