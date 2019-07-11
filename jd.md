@@ -499,3 +499,5 @@ https://www.jianshu.com/p/f68d6ef2dcf0
 public class RedisSessionConfig {
 }
 ```
+
+### 分布式session一致性
