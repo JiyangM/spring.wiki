@@ -327,3 +327,9 @@ QueueSize: 0
 如果运行的线程等于或多于 corePoolSize，则 Executor始终首选将请求加入队列，而不添加新的线程。
 
 如果无法将请求加入队列，则创建新的线程，除非创建此线程超出 maximumPoolSize，在这种情况下，任务将被拒绝。
+
+---
+
+### 线程池参数的问题
+
+https://blog.csdn.net/daiqinge/article/details/51179445
