@@ -37,3 +37,39 @@ public @interface CacheExpire {
     long value() default 0;
 }
 ```
+
+---
+
+### EnvironmentAware  可以读取配置文件中的配置数据
+
+直接上代码，比如我的application.properties文件有如下配置（这里说明一下SpringBoot应用默认的配置文件名就叫做application.properties，可以直接放在当前项目的根目录下，或者一个名叫config的子目录下） 
+
+```java
+@Configuration
+ public class MyProjectc implements EnvironmentAware {
+
+    @Override
+    public void setEnvironment(Environment environment) {
+            String projectName =      environment.getProperty("project.name");
+            System.out.println(projectName);
+    }
+ }  
+```
+
+---
+
+### WebMvcConfigurerAdapter 可以添加拦截器
+```
+ @Override
+    public void addInterceptors(InterceptorRegistry registry) {
+        registry.addInterceptor(new SwaggerInterceptor()).addPathPatterns("/v2/api-docs/**");
+    }
+```
+
+---
+
+### HandlerInterceptorAdapter  可以定义拦截器
+
+
+
+
