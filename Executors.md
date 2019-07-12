@@ -24,66 +24,6 @@
     }
 ```
 
-#### ThreadPoolExecutor的由来。
-
-ThreadPoolExecutor
-
-
-ThreadPoolExecutor 继承自AbstractExecutorService ,AbstractExecutorService实现了ExecutorService，ExecutorService继承自Executor。
-
-#### 线程池核心参数和方法
-```java
-public class ThreadPoolExecutor extends AbstractExecutorService {
- private volatile long keepAliveTime;
- private volatile boolean allowCoreThreadTimeOut;
- private volatile int corePoolSize;
- private volatile int maximumPoolSize;
- private volatile ThreadFactory threadFactory;
- private final BlockingQueue<Runnable> workQueue;
-
-    public static class CallerRunsPolicy implements RejectedExecutionHandler {
-        public CallerRunsPolicy() { }
-
-        public void rejectedExecution(Runnable r, ThreadPoolExecutor e) {
-            if (!e.isShutdown()) {
-                r.run();
-            }
-        }
-    }
-
-    public static class AbortPolicy implements RejectedExecutionHandler {
-        public AbortPolicy() { }
-
-        public void rejectedExecution(Runnable r, ThreadPoolExecutor e) {
-            throw new RejectedExecutionException("Task " + r.toString() +
-                                                 " rejected from " +
-                                                 e.toString());
-        }
-    }
-
-    public static class DiscardPolicy implements RejectedExecutionHandler {
-
-        public DiscardPolicy() { }
-
-        public void rejectedExecution(Runnable r, ThreadPoolExecutor e) {
-        }
-    }
-
-
-    public static class DiscardOldestPolicy implements RejectedExecutionHandler {
-
-        public DiscardOldestPolicy() { }
-
-        public void rejectedExecution(Runnable r, ThreadPoolExecutor e) {
-            if (!e.isShutdown()) {
-                e.getQueue().poll();
-                e.execute(r);
-            }
-        }
-    }
-}
-```
-
 #### Executors 创建具体线程的实例：
 -  ##### 1.newFixedThreadPool 保持固定的活跃线程的数量。
 
@@ -170,6 +110,9 @@ QueueSize: 3
 LinkedBlockingQueue
 
 LinkedBlockingQueue在入队列和出队列时使用的是不同的Lock，意味着他们之间不存在互斥关系，在多CPU情况下，他们能正在在同一时刻既消费，又生产，真正做到并行。
+
+现在回过头来思考FixedThreadPool，前面说过他的特点在于这种线程池的线程个数是固定的，而且阻塞队列是可以存储任务的，因此这种线程池不会拒绝任务，而且不会开辟新的线程，也不会因为线程的长时间不使用而销毁线程。这是典型的生产者----消费者问题，这种线程池适合用在稳定且固定的并发场景，
+
 
 ```java
    //创建一个固定线程的线程池
