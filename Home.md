@@ -2,7 +2,7 @@
 
 ## [💡jvm](https://github.com/JiyangM/spring/wiki/jvm)
    - [JVM调优](https://github.com/JiyangM/spring/wiki/JVM%E8%B0%83%E4%BC%98)
-   - [面试](https://github.com/JiyangM/spring/wiki/JVM%E8%B0%83%E4%BC%98)v
+   - [面试](https://github.com/JiyangM/spring/wiki/JVM%E8%B0%83%E4%BC%98)
 
 
 
@@ -89,6 +89,7 @@
    - ##### @SpringBootApplication
    - ##### @EnableCaching、@EnableRetry、@EnableAsync
  - #### [spring 事务管理](https://github.com/JiyangM/spring/wiki/%E4%BA%8B%E5%8A%A1%E7%AE%A1%E7%90%86)
+ - #### [spring bean 实例化 @Autowired](https://github.com/JiyangM/spring/wiki/@Autowired)
 
 
 ## [💡redis](https://zhuanlan.zhihu.com/p/32540678)
