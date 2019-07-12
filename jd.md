@@ -596,9 +596,15 @@ Redis的Rehash机制是这样，首先创建新的哈希表，其次进行数据
 
 ### 线上的服务器监控指标，你认为哪些指标是最需要关注的？为什么？
 
+https://blog.csdn.net/heyongluoyao8/article/details/51413668
+
 ### soa和微服务的区别？
 
 ### 单机系统演变为分布式系统，会涉及到哪些技术的调整？请从前面负载到后端详细描述。
 
-### 设计一个秒杀系统？
+- 分布式事务 使用分布式锁
+- session  spring session  
 
+## 设计一个秒杀系统？
+
+https://blog.csdn.net/CSDN_Terence/article/details/77744042
