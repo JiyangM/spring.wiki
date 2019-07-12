@@ -167,6 +167,10 @@ QueueSize: 3
 
 设想当我们固定LinkedBlockingDeque的长度时，会发生什么变化
 
+LinkedBlockingQueue
+
+LinkedBlockingQueue在入队列和出队列时使用的是不同的Lock，意味着他们之间不存在互斥关系，在多CPU情况下，他们能正在在同一时刻既消费，又生产，真正做到并行。
+
 ```java
    //创建一个固定线程的线程池
         ThreadPoolExecutor service = new ThreadPoolExecutor(2, 2, 0L, TimeUnit.MILLISECONDS, new LinkedBlockingDeque<>(1));
