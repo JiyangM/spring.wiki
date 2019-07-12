@@ -88,8 +88,11 @@
  - #### [spring boot](https://github.com/JiyangM/spring/wiki/spring-boot)
    - ##### @SpringBootApplication
    - ##### @EnableCaching、@EnableRetry、@EnableAsync
+ - 常用注解 ：@SpringBootApplication、@Component、@Configuration、@Profile({"dev", "dohko"})、@ControllerAdvice、@ComponentScan
  - #### [spring 事务管理](https://github.com/JiyangM/spring/wiki/%E4%BA%8B%E5%8A%A1%E7%AE%A1%E7%90%86)
  - #### [spring bean 实例化 @Autowired](https://github.com/JiyangM/spring/wiki/@Autowired)
+ - #### [spring 常用类](https://github.com/JiyangM/spring/wiki/spring-%E7%BB%84%E4%BB%B6) 
+ - #### [全局异常处理] 
 
 
 ## [💡redis](https://zhuanlan.zhihu.com/p/32540678)
