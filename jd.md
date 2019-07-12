@@ -575,6 +575,17 @@ dubbo.
 
 ### Redis如何解决key冲突？
 
+当哈希表的哈希因子达到一定阈值的时候，为了减小冲突率，需要进行Rehash操作。
+Redis的Rehash机制是这样，首先创建新的哈希表，其次进行数据迁移。
+因为整体数据迁移是及其耗时的操作，Redis将数据迁移操作散列在每次数据请求处理中，比如前端请求key，如果发现key在老的哈希表中，会将它迁移到新的哈希表中。
+
+从结构上看每个字典中都包含了两个hashtable。
+那么为什么一个字典会需要两个hashtable？
+首先redis在正常读写时会用到一个hashtable，而另一个hashtable的作用实际上是作为字典在进行rehash时的一个临时载体。
+我们可以这么理解，redis开始只会用一个hashtable去读写，如果这个hashtable的数据量增加或者缩减到某个值，到达了rehash的条件，redis便会开始根据数据量和链（bucket）的个数初始化那个备用的hashtable，来使这个hashtable从容量上满足后续的使用，并开始把之前的hashtable的数据迁移到这个新的hashtable上来，当然这种迁移是对每个节点值进行一次hash运算。等到数据全部迁移完成，再进行一次hashtable的地址更名，把这个备用的hashtable为正式的hashtable，同时清空另一个hashtable以供下一次rehash使用。
+
+
+
 ### 如何保证数据库与redis缓存一致的
 
 ### 项目中消息队列怎么用的？使用哪些具体业务场景？
