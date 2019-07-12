@@ -88,7 +88,7 @@
  - #### [spring boot](https://github.com/JiyangM/spring/wiki/spring-boot)
    - ##### @SpringBootApplication
    - ##### @EnableCaching、@EnableRetry、@EnableAsync
- - #### [spring 事务管理](https://github.com/JiyangM/spring/wiki/spring-boot)
+ - #### [spring 事务管理](https://github.com/JiyangM/spring/wiki/%E4%BA%8B%E5%8A%A1%E7%AE%A1%E7%90%86)
 
 
 ## [💡redis](https://zhuanlan.zhihu.com/p/32540678)
