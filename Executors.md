@@ -333,3 +333,13 @@ QueueSize: 0
 ### 线程池参数的问题
 
 https://blog.csdn.net/daiqinge/article/details/51179445
+
+### 任务拒绝策略
+
+1、直接丢弃（DiscardPolicy）
+
+2、丢弃队列中最老的任务(DiscardOldestPolicy)。
+
+3、抛异常(AbortPolicy)
+
+4、将任务分给调用线程来执行(CallerRunsPolicy)。
