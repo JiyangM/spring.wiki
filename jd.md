@@ -556,6 +556,10 @@ public class RedisSessionConfig {
 
 ### 用到过哪些rpc框架？
 
+Hessian（基于HTTP的远程方法调用）基于HTTP协议传输。HessianProxyFactoryBean。
+
+dubbo.
+
 ### Java web过滤器的生命周期？
 
 ---
