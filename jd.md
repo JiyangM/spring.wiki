@@ -55,7 +55,7 @@ PreparedStatement 防止sql注入的原理，会将参数中的单引号转义
 
 return str.replaceAll(".*([';]+|(--)+).*", " ");
 
-```
+
 PreparedStatement  百分之百的防止SQL注入吗？不是的对于用户输入的% PreparedStatement 是不会做转义处理，在模糊查询时将对数据有影响。
 
 解决办法
