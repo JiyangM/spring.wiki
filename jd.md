@@ -85,7 +85,12 @@ X锁为排他锁，持有X锁的事务可以对该行进行修改操作。
 如果一条记录被加了S锁，那么其他事务仍可以对其加S锁。
 如果一条记录被加了X锁，那么其他事务不可以对其他加S锁或者X锁。
 
+设置共享锁：SELECT ... LOCK IN SHARE MODE; 共享锁都是行锁
+设置排他锁：SELECT ... FOR UPDATE; 排它锁可以使行锁也可以是表锁
 
+mysql InnoDB引擎默认的修改数据语句
+
+update,delete,insert都会自动给涉及到的数据加上排他锁，select语句默认不会加任何锁类型
 
 Java JUC中的atomic包就是乐观锁的一种实现，AtomicInteger 通过CAS（Compare And Set）操作实现线程安全的自增。
 MySQL隐式和显示锁定
