@@ -111,6 +111,7 @@ SELECT count(*) as total FROM test WHERE username = "mraz" FOR UPDATE
 意向排他锁，简称IX，其作用在于：通知数据库接下来需要施加什么锁并对表加锁。如果需要对记录A加排他锁，那么此时innodb会先找到这张表，对该表加意向排他锁之后，再对记录A添加排他锁。
 意向共享锁和意向排它锁是数据库主动加的，不需要我们手动处理
 
+https://www.cnblogs.com/rainwang/p/4429211.html
 
 Java JUC中的atomic包就是乐观锁的一种实现，AtomicInteger 通过CAS（Compare And Set）操作实现线程安全的自增。
 MySQL隐式和显示锁定
