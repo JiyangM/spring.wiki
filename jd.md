@@ -113,6 +113,17 @@ SELECT count(*) as total FROM test WHERE username = "mraz" FOR UPDATE
 
 https://www.cnblogs.com/rainwang/p/4429211.html
 
+#### repeatable read
+
+可对读取到的记录加锁 (记录锁)，同时保证对读取的范围加锁（范围锁），保证新的满足查询条件的记录不会被插入。
+
+SQL规范下的repeatable read允许出现幻读，但InnoDB依靠范围锁，在repeatable read级别下也可避免幻读。
+
+是InnoDB的默认隔离级别。
+
+使用乐观锁（MVCC），使用范围锁。
+
+
 Java JUC中的atomic包就是乐观锁的一种实现，AtomicInteger 通过CAS（Compare And Set）操作实现线程安全的自增。
 MySQL隐式和显示锁定
 MySQL InnoDB采用的是两阶段锁定协议（two-phase locking protocol）。在事务执行过程中，随时都可以执行锁定，锁只有在执行 COMMIT或者ROLLBACK的时候才会释放，并且所有的锁是在同一时刻被释放。前面描述的锁定都是隐式锁定，InnoDB会根据事务隔离级别在需要的时候自动加锁。
