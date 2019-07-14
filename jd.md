@@ -23,7 +23,9 @@ String sql = "select * from table where user_name='" + userName +"' and pass_wor
 
 select * from table where user_name ='zhanghao' and 'pass_word=123'
 
-select * from table where user_name ='' or 1=1 -- 'and pass_word='123'
+select * from table where user_name ='' or 1=1 #'and pass_word='123'
+
+其中用户如果数据的参数值是' or 1=1 #'  # 在mysql中表示注释，则该sql也会执行成功。 
 
 防止SQl注入手段
 很多语言已经帮我们做好了对应的API。比如Java我们用PreparedStatement
@@ -34,12 +36,27 @@ select * from table where user_name ='' or 1=1 -- 'and pass_word='123'
    preState.setString(2, password);
    ResultSet rs = preState.executeQuery();
 
+PreparedStatement 防止sql注入的原理，会将参数中的单引号转义
+
+```java
+ String sql = "select * from goods where min_name = ?";  // 含有参数
+ PreparedStatement st = conn.prepareStatement(sql);
+ st.setString(1, "儿童'"); // 参数赋值
+ System.out.println(st.toString()); //com.mysql.jdbc.JDBC4PreparedStatement@d704f0: select * from goods where min_name = '儿童\''
+```
+上面的sql在执行的时候将会报错，从而防止了sql注入。
+
+上面的是String参数防止sql注入的方式，对于整数类型，PreparedStatement 提供了 setInt setLong 的方式。
+
+
 或者，我们可以用正则，把 有 单引号(‘)，分号(;) 和 注释符号(–)的语句给替换掉来防止SQL注入
 
-   return str.replaceAll(".*([';]+|(--)+).*", " ");
+return str.replaceAll(".*([';]+|(--)+).*", " ");
 
 ```
-我们可以看下mysql的底层的setString();方法，其实就是用值代替了？的位置，并且在值的两边加上了单引号，然后再把值当中的所有单引号替换成了斜杠单引号，说白了就是把值当中的所有单引号给转义了!这就达到了防止sql注入的目的，说白了mysql驱动的PreparedStatement实现类的setString();方法内部做了单引号的转义，而Statement不能防止sql注入，就是因为它没有把单引号做转义，而是简单粗暴的直接拼接字符串，所以达不到防止sql注入的目的。
+PreparedStatement  百分之百的防止SQL注入吗？不是的对于用户输入的% PreparedStatement 是不会做转义处理，在模糊查询时将对数据有影响。
+
+解决办法
 
 ---
 
