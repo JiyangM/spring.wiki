@@ -6,6 +6,7 @@ session：会话　　　　  对应servlet中HttpSession
 request：一次请求　　  对应servlet中的HttpServletRequest
 page：当前页面
 
+```
 ---
 
 ### 如何防止SQL注入？
