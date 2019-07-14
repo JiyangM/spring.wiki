@@ -38,6 +38,7 @@ select * from table where user_name ='' or 1=1 #'and pass_word='123'
 
 PreparedStatement 防止sql注入的原理，会将参数中的单引号转义
 
+```
 ```java
  String sql = "select * from goods where min_name = ?";  // 含有参数
  PreparedStatement st = conn.prepareStatement(sql);
