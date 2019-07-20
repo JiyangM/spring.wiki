@@ -1,0 +1,65 @@
+#### 快捷键 
+
+- 打开Setting 窗口 ： Ctrl + Alt+ S
+
+
+#### maven
+
+- 查看maven依赖： pom.xml -> diagrams-> show Dep 可查看冲突
+
+
+#### Diff
+
+- 比较文件差异，右键->compare with Cli
+
+
+####  代码提示快捷补全
+
+打印输出
+
+- sout    System.out.println();
+- soutv   System.out.println("args = " + args);
+- soutp   System.out.println("args = [" + args + "]");
+- soutm   System.out.println("GlobalExceptionHandler.main");
+
+
+生成main方法
+- psvm
+
+
+for 循环
+
+- itar  遍历数组
+```java
+		for (int i = 0; i < args.length; i++) {
+			String arg = args[i];
+			
+		}
+```
+- itco 遍历Collection iter
+```java
+		for (Iterator iterator = collection.iterator(); iterator.hasNext(); ) {
+			Object next =  iterator.next();
+			
+		}
+```
+- itit 遍历Iterator 
+```java
+		while (iterator.hasNext()) {
+			Object next =  iterator.next();
+			
+		}
+```
+- ltli for 循环遍历list
+```java
+		for (int i = 0; i < list.size(); i++) {
+			Object o =  list.get(i);
+			
+		}
+```
+
+
+- fori
+- iter  foreach循环
+
+
