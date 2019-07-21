@@ -73,4 +73,8 @@ for 循环
 shift double -> editor tab
 ```
 
+### 设置运行内存
 
+```
+修改 vmoptions 文件
+```
