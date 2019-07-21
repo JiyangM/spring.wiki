@@ -73,8 +73,30 @@ for 循环
 shift double -> editor tab
 ```
 
+### 类注释模板
+```
+file and Code templates
+
+#if (${PACKAGE_NAME} && ${PACKAGE_NAME} != "")package ${PACKAGE_NAME};#end
+/**
+ * ${DESCRIPTION}
+ * @author ${USER}
+ * @create ${YEAR}-${MONTH}-${DAY} ${TIME}
+ */
+public class ${NAME} {
+
+}
+```
+
 ### 设置运行内存
 
 ```
 修改 vmoptions 文件
+```
+
+---
+阿里巴巴代码规范插件
+
+```
+alibaba
 ```
