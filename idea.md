@@ -66,4 +66,11 @@ for 循环
 - fori
 - iter  foreach循环
 
+---
+
+### 设置显示多层Tab
+```
+shift double -> editor tab
+```
+
 
