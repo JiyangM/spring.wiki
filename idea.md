@@ -66,6 +66,22 @@ for 循环
 - fori
 - iter  foreach循环
 
+
+- var 变量类型声明 
+
+"abc".var
+
+new Object().var
+
+- null 空判断
+```
+"abc".null
+```
+
+- not null 非空判断
+```
+
+```
 ---
 
 ### 设置显示多层Tab
