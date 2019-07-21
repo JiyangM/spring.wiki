@@ -23,8 +23,12 @@
 - soutm   System.out.println("GlobalExceptionHandler.main");
 
 
-生成main方法
-- psvm
+ps 命令
+- psvm  生成main方法
+- psf   public static final 
+- psfs 	public static final String 
+
+
 
 
 for 循环
