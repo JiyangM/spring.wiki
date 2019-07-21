@@ -80,7 +80,7 @@ file and Code templates
 #if (${PACKAGE_NAME} && ${PACKAGE_NAME} != "")package ${PACKAGE_NAME};#end
 /**
  * ${DESCRIPTION}
- * @author ${USER}
+ * @author Jiyang
  * @create ${YEAR}-${MONTH}-${DAY} ${TIME}
  */
 public class ${NAME} {
