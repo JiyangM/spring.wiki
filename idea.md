@@ -16,6 +16,20 @@
 
 - F11  展示所有书签 shift + F11
 
+
+####添加收藏
+
+```
+收藏类或者方法，将光标移动到方法名上，Alt+shift+f
+```
+
+#### run anything
+
+```
+shift double -> run anything ->maven install
+```
+
+
 ####  代码提示快捷补全
 
 打印输出
