@@ -133,3 +133,8 @@ public class ${NAME} {
 ```
 alibaba
 ```
+
+搜索类似的代码
+```
+BufferedReader 右键->get relevate example
+```
