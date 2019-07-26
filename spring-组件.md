@@ -70,6 +70,87 @@ public @interface CacheExpire {
 
 ### HandlerInterceptorAdapter  可以定义拦截器
 
+--- 
+
+### 关于自定义注解的操作：
+
+- ##### 在拦截器中判断访问权限
+
+```java
+
+@Override
+    public boolean preHandle(HttpServletRequest request, HttpServletResponse response, Object handler) throws Exception {
+        if (!(handler instanceof HandlerMethod)) {
+            return true;
+        }
+
+
+        HandlerMethod handlerMethod = (HandlerMethod) handler;
+        AssertAuth assertAuth = AnnotationUtils.findAnnotation(handlerMethod.getMethod(), AssertAuth.class);
+        if (assertAuth == null) {
+            return true;
+        }
+
+        boolean autoLogin = authHandler.autoLogin(request);
+        if (!autoLogin) {
+            throw new InvalidAuthException();
+        }
+
+        return true;
+    }
+```
+
+- #### 在bean初始化时 做操作
+
+```java
+ @Override
+    public Object postProcessBeforeInitialization(Object bean, String beanName) throws BeansException {
+        if (bean instanceof RedisCacheManager) {
+
+            Reflections reflections = new Reflections("com.longdai", new MethodAnnotationsScanner());
+            Set<Method> methods = reflections.getMethodsAnnotatedWith(CacheExpire.class);
+
+            log.debug("Methods annotated with CacheExpire count is:{}", methods.size());
+            for (Method method : methods) {
+                Annotation[] annotations = method.getAnnotations();
+                String[] cacheNames = {};
+                long expireAfter = 0;
+
+                Optional<Annotation> cacheableAnnotation = Arrays.stream(annotations).filter(annotation -> annotation instanceof Cacheable).findFirst();
+                Optional<Annotation> cacheExpireAnnotation = Arrays.stream(annotations).filter(annotation -> annotation instanceof CacheExpire).findFirst();
+                Optional<Annotation> cachePutAnnotation = Arrays.stream(annotations).filter(annotation -> annotation instanceof CachePut).findFirst();
+
+                if (!cacheExpireAnnotation.isPresent()) {
+                    return bean;
+                }
+                CacheExpire cacheExpire = (CacheExpire) cacheExpireAnnotation.get();
+                expireAfter = cacheExpire.value();
+                if (cacheableAnnotation.isPresent()) {
+                    Cacheable cacheable = (Cacheable) cacheableAnnotation.get();
+                    cacheNames = cacheable.value().length > 0 ? cacheable.value() : cacheable.cacheNames();
+                }
+                if (cachePutAnnotation.isPresent()) {
+                    CachePut cachePut = (CachePut) cachePutAnnotation.get();
+                    cacheNames = cachePut.value().length > 0 ? cachePut.value() : cachePut.cacheNames();
+                }
+                if (cacheNames.length > 0 && expireAfter > 0) {
+                    log.info("cacheNames:{}", GsonUtils.toJson(cacheNames));
+                    log.info("expireAfter:{}", expireAfter);
+                    long finalExpireAfter = expireAfter;
+                    Stream.of(cacheNames).forEach(cacheName -> expireMap.put(cacheName, finalExpireAfter));
+                }
+            }
+
+            if (!expireMap.isEmpty()) {
+                ((RedisCacheManager) bean).setExpires(expireMap);
+                log.info("redis expire map has been set!");
+            }
+        }
+        return bean;
+    }
+```
+
+
 
 
 
