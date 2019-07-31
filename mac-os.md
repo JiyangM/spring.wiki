@@ -21,3 +21,9 @@
 
 - command + L 跳到地址栏
 - command + T 新建标签页
+
+---
+#### iTerm
+
+- command + shift +d  command +d  分屏
+- command f 查找
