@@ -157,6 +157,9 @@ public @interface CacheExpire {
 
 https://www.cnblogs.com/chry/p/7260778.html
 
+### @EnableAutoConfiguration(exclude = {DataSourceAutoConfiguration.class})
+
+springboot 的自动配置注解 在我们想要自己实现 datasource 的时候可以进行排除掉。
 
 
 
