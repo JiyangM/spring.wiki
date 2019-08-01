@@ -149,6 +149,14 @@ public @interface CacheExpire {
         return bean;
     }
 ```
+---
+
+### @RefreshScope 注释
+
+配置自动刷新
+
+https://www.cnblogs.com/chry/p/7260778.html
+
 
 
 
