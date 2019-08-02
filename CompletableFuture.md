@@ -104,3 +104,22 @@ f2 开始
 f1 睡完
 f2 睡完
 ```
+---
+
+### 对列表数据操作  等待所有事件完成开启 另一个事件
+```java
+StringBuilder result = new StringBuilder();
+        List messages = Arrays.asList("a", "b", "c");
+        List<CompletableFuture> futures = messages.stream()
+                                                  .map(msg -> CompletableFuture.completedFuture(msg).thenApplyAsync(
+                                                      s -> delayedUpperCase(s)))
+                                                  .collect(Collectors.toList());
+        CompletableFuture allOf = CompletableFuture.allOf(futures.toArray(new CompletableFuture[futures.size()]))
+                                                   .whenComplete((v, th) -> {
+                                                       futures.forEach(cf -> assertTrue(isUpperCase(cf.getNow(null))));
+                                                       result.append("done");
+                                                   });
+        allOf.join();
+        assertTrue("Result was empty", result.length() > 0);
+```
+
