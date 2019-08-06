@@ -8,6 +8,7 @@
 ## [💡base]()
   - [CompletableFuture](https://github.com/JiyangM/spring/wiki/CompletableFuture)
   - [StampedLock](https://github.com/JiyangM/spring/wiki/CompletableFuture)
+  - [Math]()
 
 
 <!--
