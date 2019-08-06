@@ -6,7 +6,7 @@
 
 
 ## [💡base]()
-  - [CompleteFuture]()
+  - [CompletableFuture]()
 
 
 <!--
