@@ -5,7 +5,7 @@
  <!--  - [面试](https://github.com/JiyangM/spring/wiki/JVM%E8%B0%83%E4%BC%98)-->
 
 
-## [💡base]()
+## [💡Base]()
   - [CompletableFuture](https://github.com/JiyangM/spring/wiki/CompletableFuture)
   - [StampedLock](https://github.com/JiyangM/spring/wiki/CompletableFuture)
   - [ParameterNames]()
@@ -13,6 +13,7 @@
   - [Math]()
   - [16种常用工具](https://juejin.im/post/5d4a25b351882505c105cc6e) 
   - [AOP DEMO](https://juejin.im/post/5d48d97df265da039134fbc3)
+  - [Consumer、Supplier、Predicate](https://juejin.im/post/5d43c8a66fb9a06ade10f1d8)
 
 
 <!--
