@@ -139,9 +139,11 @@
 
 ## [💡hadoop](https://github.com/JiyangM/spring/wiki/hadoop)
 
+### [spring shiro](https://segmentfault.com/a/1190000014479154)
+
+### [spring security](https://github.com/JiyangM/spring/wiki)
 
 <!--
-### [spring security](https://github.com/JiyangM/spring/wiki)
 
 ## Spring
 - [Resource 资源定位](https://github.com/JiyangM/spring/wiki/Spring-统一资源定位)
