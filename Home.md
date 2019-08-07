@@ -15,6 +15,11 @@
   - [AOP DEMO](https://juejin.im/post/5d48d97df265da039134fbc3)
   - [Consumer、Supplier、Predicate](https://juejin.im/post/5d43c8a66fb9a06ade10f1d8)
 
+### spring
+  - #### [spring shiro](https://segmentfault.com/a/1190000014479154)
+  - #### [spring security](https://github.com/JiyangM/spring/wiki)
+  - #### [spring retry](https://www.jianshu.com/p/314059943f1c)
+  - #### [spring boot mail](https://mrbird.cc/Spring-Boot-Email.html)
 
 <!--
 ## JDK
@@ -125,10 +130,7 @@
   - #### [触发器](https://juejin.im/entry/5b57ec015188251aa8292a69#comment)
   - #### [innodb引擎的特性](https://github.com/JiyangM/spring/wiki/innodb%E5%BC%95%E6%93%8E%E7%9A%84%E7%89%B9%E6%80%A7)
 
-### spring
-  - #### [spring shiro](https://segmentfault.com/a/1190000014479154)
-  - #### [spring security](https://github.com/JiyangM/spring/wiki)
-  - #### [spring retry](https://www.jianshu.com/p/314059943f1c)
+
 
 
 ## [💡mybatis](https://github.com/JiyangM/spring/wiki/mybatis)
