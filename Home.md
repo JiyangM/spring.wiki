@@ -123,7 +123,7 @@
   - #### [触发器](https://juejin.im/entry/5b57ec015188251aa8292a69#comment)
   - #### [innodb引擎的特性](https://github.com/JiyangM/spring/wiki/innodb%E5%BC%95%E6%93%8E%E7%9A%84%E7%89%B9%E6%80%A7)
 
-## [💡mybatis](https://blog.csdn.net/eaphyy/article/details/71190441)
+## [💡mybatis](https://github.com/JiyangM/spring/wiki/mybatis)
 
 ## [💡zookeeper](https://blog.csdn.net/qq_21989939/article/details/92821948)
 
