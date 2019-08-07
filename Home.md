@@ -11,7 +11,8 @@
   - [ParameterNames]()
   - [Arrays.parallel]()
   - [Math]()
-  - [16种常用工具](https://juejin.im/post/5d4a25b351882505c105cc6e)
+  - [16种常用工具](https://juejin.im/post/5d4a25b351882505c105cc6e) 
+  - [AOP DEMO](https://juejin.im/post/5d48d97df265da039134fbc3)
 
 
 <!--
