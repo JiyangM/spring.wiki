@@ -21,3 +21,13 @@ CAS操作是CPU级别的指令，在Java中CAS操作在Unsafe类中（Unsafe，�
 
 第三个原因是Disruptor采用了RingBuffer。Ring Buffer 是一个数组，它比链表要快，而且有一个容易预测的访问模式，数据可以在硬件层面预加载到高速缓存，极大的提高了数据访问的速度。
 RingBuffer可以预先分配内存，并且保持数组元素永远有效。这意味着内存垃圾收集（GC）在这种情况下几乎什么也不用做。
+
+
+
+### 单生产者 多消费者
+https://357029540.iteye.com/blog/2396187
+
+### 单生产者 单消费者
+
+https://colobu.com/2014/08/01/3-steps-to-create-a-disruptor-application/
+https://blog.csdn.net/shengqianfeng/article/details/80686889
