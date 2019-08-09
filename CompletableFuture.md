@@ -123,3 +123,6 @@ StringBuilder result = new StringBuilder();
         assertTrue("Result was empty", result.length() > 0);
 ```
 
+---
+
+https://juejin.im/post/5d4c1bfef265da03be48c623
