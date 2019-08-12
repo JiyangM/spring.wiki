@@ -17,8 +17,8 @@
 
 ### spring
   - #### [spring shiro](https://segmentfault.com/a/1190000014479154)
-  - #### [spring security](https://github.com/JiyangM/spring/wiki)
-  - #### [spring retry](https://www.jianshu.com/p/314059943f1c)
+  - #### [spring security ](https://github.com/JiyangM/spring/wiki)
+  - #### [spring retry VS guava rety](https://www.jianshu.com/p/314059943f1c)
   - #### [spring boot mail](https://mrbird.cc/Spring-Boot-Email.html)
 
 <!--
