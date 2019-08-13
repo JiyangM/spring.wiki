@@ -123,6 +123,33 @@ wt 等待IO CPU时间。
 ```
 
 
+### pstree 以树状图显示正在运行中的进程  -p 显示所有进程号
+
+```java
+init─┬─AliYunDun───19*[{AliYunDun}]
+     ├─AliYunDunUpdate───3*[{AliYunDunUpdat}]
+     ├─aliyun-service
+     ├─atd
+     ├─auditd───{auditd}
+     ├─crond
+     ├─dhclient
+     ├─irqbalance
+     ├─6*[mingetty]
+     ├─nginx───4*[nginx]
+     ├─rsyslogd───3*[{rsyslogd}]
+     ├─salt-minion─┬─salt-minion
+     │             └─2*[{salt-minion}]
+     ├─sshd───sshd───sshd───bash───pstree
+     ├─supervisord─┬─java───76*[{java}]
+     │             ├─java───50*[{java}]
+     │             ├─java───39*[{java}]
+     │             ├─java───110*[{java}]
+     │             ├─java───31*[{java}]
+     │             └─java───48*[{java}]
+     ├─udevd───2*[udevd]
+     └─zabbix_agentd───10*[zabbix_agentd]
+```
+
 ---
 
 nginx
