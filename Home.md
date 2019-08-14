@@ -21,6 +21,8 @@
   - #### [spring retry VS guava rety](https://www.jianshu.com/p/314059943f1c)
   - #### [spring boot mail](https://mrbird.cc/Spring-Boot-Email.html)
 
+### maven
+
 <!--
 ## JDK
 - #### lang
