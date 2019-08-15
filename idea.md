@@ -152,3 +152,10 @@ BufferedReader 右键->get relevate example
 ### 变量名转换 驼峰 下划线 等
 
 - option + shift +k
+
+
+---
+
+### sonarLine 代码检测
+
+### .ignore 忽略不需要提交的文件
