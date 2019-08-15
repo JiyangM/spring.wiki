@@ -24,6 +24,8 @@
   - #### [spring @bean相关注解 @profile,@scope,@lazy,@depends-on @primary](https://www.javazhiyin.com/40296.html)
   - #### [spring 30+ 常用注解](https://www.javazhiyin.com/39770.html)
 
+### [lombook](https://github.com/JiyangM/spring/wiki/lombook)
+
 ### [maven](https://github.com/JiyangM/spring/wiki/maven)
 
 ### [linux](https://github.com/JiyangM/spring/wiki/linux)
