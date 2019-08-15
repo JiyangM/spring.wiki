@@ -14,6 +14,7 @@
   - [16种常用工具](https://juejin.im/post/5d4a25b351882505c105cc6e) 
   - [AOP DEMO](https://juejin.im/post/5d48d97df265da039134fbc3)
   - [Consumer、Supplier、Predicate](https://juejin.im/post/5d43c8a66fb9a06ade10f1d8)
+  - [MappedByteBuffer 内存文件映射](https://juejin.im/post/5d53c0e1f265da0390052545)
 
 ### spring
   - #### [spring shiro](https://segmentfault.com/a/1190000014479154)
