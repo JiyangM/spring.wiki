@@ -32,6 +32,8 @@
 
 ### [mac](https://github.com/JiyangM/spring/wiki/linux)
 
+### [log 正确打日志的方式](https://www.javazhiyin.com/39746.html)
+
 <!--
 ## JDK
 - #### lang
