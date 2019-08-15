@@ -138,3 +138,17 @@ alibaba
 ```
 BufferedReader 右键->get relevate example
 ```
+
+---
+
+### 大小写转换
+
+- shift+command+U
+
+### 翻译
+
+- control +command +U
+
+### 变量名转换 驼峰 下划线 等
+
+- option + shift +k
