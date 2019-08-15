@@ -16,6 +16,7 @@
   - [Consumer、Supplier、Predicate](https://juejin.im/post/5d43c8a66fb9a06ade10f1d8)
   - [MappedByteBuffer 内存文件映射](https://juejin.im/post/5d53c0e1f265da0390052545)
   - [if else代码优化](https://juejin.im/post/5cc6a7fc5188250f015b5843)
+  - [恕我直言，在座的各位根本写不好Java！](https://www.javazhiyin.com/34182.html)
 
 ### spring
   - #### [spring shiro](https://segmentfault.com/a/1190000014479154)
