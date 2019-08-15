@@ -21,7 +21,8 @@
   - #### [spring security ](https://github.com/JiyangM/spring/wiki)
   - #### [spring retry VS guava rety](https://www.jianshu.com/p/314059943f1c)
   - #### [spring boot mail](https://mrbird.cc/Spring-Boot-Email.html)
-  - #### [spring 注解 @bean @profile,@scope,@lazy,@depends-on @primary](https://www.javazhiyin.com/40296.html)
+  - #### [spring @bean相关注解 @profile,@scope,@lazy,@depends-on @primary](https://www.javazhiyin.com/40296.html)
+  - #### [spring 30+ 常用注解](https://www.javazhiyin.com/39770.html)
 
 ### [maven](https://github.com/JiyangM/spring/wiki/maven)
 
