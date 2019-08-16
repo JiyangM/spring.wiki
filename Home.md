@@ -38,6 +38,8 @@
 ### [log 正确打日志的方式](https://www.javazhiyin.com/39746.html)
 
 ### [mybatis plus](https://www.javazhiyin.com/37679.html)
+
+### [图数据库 Neo4j](https://www.javazhiyin.com/4602.html)
 <!--
 ## JDK
 - #### lang
