@@ -23,7 +23,7 @@
     - [Guava RateLimiter]()
     - [Redis实现RateLimiter](https://github.com/JiyangM/spring/wiki/Redis-RateLimiter)
     - [限流神器 Sentinel](https://github.com/alibaba/Sentinel)
-  - http clinet
+  - http cliebt
     - restTemplate
     - [spring5 webClient restTemplate的替代品](https://github.com/JiyangM/spring/wiki/web-clinet)
 
