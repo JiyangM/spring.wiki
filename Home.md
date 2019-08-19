@@ -23,6 +23,9 @@
     - [Guava RateLimiter]()
     - [Redis实现RateLimiter](https://github.com/JiyangM/spring/wiki/Redis-RateLimiter)
     - [限流神器 Sentinel](https://github.com/alibaba/Sentinel)
+  - http clinet
+    - restTemplate
+    - [spring5 webClient restTemplate的替代品]()
 
 ### spring
   - #### [spring shiro](https://segmentfault.com/a/1190000014479154)
