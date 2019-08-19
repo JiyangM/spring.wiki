@@ -22,6 +22,7 @@
   - 限流器
     - [Guava RateLimiter]()
     - [Redis实现RateLimiter](https://github.com/JiyangM/spring/wiki/Redis-RateLimiter)
+    - [限流神器 Sentinel]
 
 ### spring
   - #### [spring shiro](https://segmentfault.com/a/1190000014479154)
