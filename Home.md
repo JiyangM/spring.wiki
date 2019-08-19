@@ -21,7 +21,7 @@
   - [用户 角色 权限 设计方案（扩展RBAC）](https://www.javazhiyin.com/16651.html)
   - 限流器
     - [Guava RateLimiter]()
-    - [Redis实现RateLimiter] (https://segmentfault.com/a/1190000012947169)
+    - [Redis实现RateLimiter](https://segmentfault.com/a/1190000012947169)
 
 ### spring
   - #### [spring shiro](https://segmentfault.com/a/1190000014479154)
