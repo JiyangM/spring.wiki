@@ -19,6 +19,10 @@
   - [恕我直言，在座的各位根本写不好Java！](https://www.javazhiyin.com/34182.html)
   - [阿里巴巴的26款超神Java开源项目！](https://www.javazhiyin.com/33790.html)
   - [用户 角色 权限 设计方案（扩展RBAC）](https://www.javazhiyin.com/16651.html)
+  - 限流器
+    - [Guava RateLimiter]()
+    - [Redis实现RateLimiter] (https://segmentfault.com/a/1190000012947169)
+
 ### spring
   - #### [spring shiro](https://segmentfault.com/a/1190000014479154)
   - #### [spring security ](https://github.com/JiyangM/spring/wiki)
