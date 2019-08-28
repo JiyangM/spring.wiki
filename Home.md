@@ -29,6 +29,7 @@
     - [spring5 webClient restTemplate的替代品](https://github.com/JiyangM/spring/wiki/web-clinet)
   - [Java 范型通配符](https://www.javazhiyin.com/41700.html)
   - [阿里离线数据同步工具 DataX](https://github.com/alibaba/DataX)
+  - Google Collections MapMaker融合了Weak Reference，线程安全，高并发性能，异步超时清理，自定义构建元素等强大功能于一身。
 
 ### spring
   - #### [spring shiro](https://segmentfault.com/a/1190000014479154)
