@@ -26,10 +26,19 @@
     - [限流神器 Sentinel](https://github.com/alibaba/Sentinel)
   - http client
     - restTemplate
+    - feign
+    - retrofit 神器请往这里看
     - [spring5 webClient restTemplate的替代品](https://github.com/JiyangM/spring/wiki/web-clinet)
   - [Java 范型通配符](https://www.javazhiyin.com/41700.html)
   - [阿里离线数据同步工具 DataX](https://github.com/alibaba/DataX)
-  - [Google Collections MapMaker融合了Weak Reference，线程安全，高并发性能，异步超时清理，自定义构建元素等强大功能于一身。]()
+  - [Google Collections 装X神器](https://www.ibm.com/developerworks/cn/java/j-lo-googlecollection/index.html)
+    - Immutable Collections: 还在使用 Collections.unmodifiableXXX() ？ Immutable Collections 这才是真正的不可修改的集合
+    - Multiset: 看看如何把重复的元素放入一个集合
+    - Multimaps: 需要在一个 key 对应多个 value 的时候 , 自己写一个实现比较繁琐 - 让 Multimaps 来帮忙
+    - BiMap: java.util.Map 只能保证 key 的不重复，BiMap 保证 value 也不重复
+    - MapMaker: 融合了Weak Reference，线程安全，高并发性能，异步超时清理，自定义构建元素等强大功能于一身
+    - Ordering class: 大家知道用 Comparator 作为比较器来对集合排序，但是对于多关键字排序 Ordering class 可以简化很多的代码
+其他特性
 
 ### spring
   - #### [spring shiro](https://segmentfault.com/a/1190000014479154)
