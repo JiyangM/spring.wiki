@@ -42,6 +42,7 @@
     - MapMaker: 融合了Weak Reference，线程安全，高并发性能，异步超时清理，自定义构建元素等强大功能于一身
     - Ordering class: 大家知道用 Comparator 作为比较器来对集合排序，但是对于多关键字排序 Ordering class 可以简化很多的代码
 其他特性
+  - [从文件压缩到缓冲区BufferInputStream,NIO,内存文件地址映射,Pipe](https://my.oschina.net/u/4030990/blog/3093411)
 
 ### spring
   - #### [spring shiro](https://segmentfault.com/a/1190000014479154)
