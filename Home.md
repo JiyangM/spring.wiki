@@ -30,7 +30,9 @@
     - retrofit 神器请往这里看
     - [spring5 webClient restTemplate的替代品](https://github.com/JiyangM/spring/wiki/web-clinet)
   - [Java 范型通配符](https://www.javazhiyin.com/41700.html)
-  - [Sharding-JDBC 分库分表](https://juejin.im/post/5c5251b1518825469414ef4a)
+  - [Sharding-JDBC 分库分表]()
+    - [分库分表](https://juejin.im/post/5c5251b1518825469414ef4a)
+    - [读写分离](https://juejin.im/post/5b88979bf265da435944018c)
   - [阿里离线数据同步工具 DataX](https://github.com/alibaba/DataX)
   - [Google Collections 装X神器](https://www.ibm.com/developerworks/cn/java/j-lo-googlecollection/index.html)
     - Immutable Collections: 还在使用 Collections.unmodifiableXXX() ？ Immutable Collections 这才是真正的不可修改的集合
