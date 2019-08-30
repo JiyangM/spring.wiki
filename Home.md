@@ -45,7 +45,7 @@
   - [从文件压缩到缓冲区BufferInputStream,NIO,内存文件地址映射,Pipe](https://my.oschina.net/u/4030990/blog/3093411)
   - [不要再自己写工具集了！]()
     - Google guava
-    - HuTool 
+    - [HuTool](https://hutool.cn/docs/#/)
     
 
 ### spring
