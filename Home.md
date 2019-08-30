@@ -34,17 +34,19 @@
     - [分库分表](https://juejin.im/post/5c5251b1518825469414ef4a)
     - [读写分离](https://juejin.im/post/5b88979bf265da435944018c)
   - [阿里离线数据同步工具 DataX](https://github.com/alibaba/DataX)
-  - [Google Collections 装X神器](https://www.ibm.com/developerworks/cn/java/j-lo-googlecollection/index.html)
-    - Immutable Collections: 还在使用 Collections.unmodifiableXXX() ？ Immutable Collections 这才是真正的不可修改的集合
-    - Multiset: 看看如何把重复的元素放入一个集合
-    - Multimaps: 需要在一个 key 对应多个 value 的时候 , 自己写一个实现比较繁琐 - 让 Multimaps 来帮忙
-    - BiMap: java.util.Map 只能保证 key 的不重复，BiMap 保证 value 也不重复
-    - MapMaker: 融合了Weak Reference，线程安全，高并发性能，异步超时清理，自定义构建元素等强大功能于一身
-    - Ordering class: 大家知道用 Comparator 作为比较器来对集合排序，但是对于多关键字排序 Ordering class 可以简化很多的代码
+
 其他特性
   - [从文件压缩到缓冲区BufferInputStream,NIO,内存文件地址映射,Pipe](https://my.oschina.net/u/4030990/blog/3093411)
   - [不要再自己写工具集了！]()
-    - Google guava
+    - Google Guava
+    - Google Tink 加密解谜
+       - [Google Collections 装X神器](https://www.ibm.com/developerworks/cn/java/j-lo-googlecollection/index.html)
+          - Immutable Collections: 还在使用 Collections.unmodifiableXXX() ？ Immutable Collections 这才是真正的不可修改的集合
+          - Multiset: 看看如何把重复的元素放入一个集合
+          - Multimaps: 需要在一个 key 对应多个 value 的时候 , 自己写一个实现比较繁琐 - 让 Multimaps 来帮忙
+          - BiMap: java.util.Map 只能保证 key 的不重复，BiMap 保证 value 也不重复
+          - MapMaker: 融合了Weak Reference，线程安全，高并发性能，异步超时清理，自定义构建元素等强大功能于一身
+          - Ordering class: 大家知道用 Comparator 作为比较器来对集合排序，但是对于多关键字排序 Ordering class 可以简化很多的代码
     - [HuTool](https://hutool.cn/docs/#/)
     
 
