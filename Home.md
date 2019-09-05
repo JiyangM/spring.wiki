@@ -35,7 +35,7 @@
     - [读写分离](https://juejin.im/post/5b88979bf265da435944018c)
   - [阿里离线数据同步工具 DataX](https://github.com/alibaba/DataX)
   - [反射](https://github.com/JiyangM/spring/wiki/%E5%8F%8D%E5%B0%84)
-  - [自定义注解使用 缓存、权限]
+  - [自定义注解使用 缓存、权限](https://www.javazhiyin.com/42540.html)
   - [从文件压缩到缓冲区BufferInputStream,NIO,内存文件地址映射,Pipe](https://my.oschina.net/u/4030990/blog/3093411)
   - [不要再自己写工具集了！]()
     - Google Tink 加密解谜
