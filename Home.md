@@ -38,8 +38,8 @@
 其他特性
   - [从文件压缩到缓冲区BufferInputStream,NIO,内存文件地址映射,Pipe](https://my.oschina.net/u/4030990/blog/3093411)
   - [不要再自己写工具集了！]()
-    - Google Guava
     - Google Tink 加密解谜
+    - Google Guava
        - [Google Collections 装X神器](https://www.ibm.com/developerworks/cn/java/j-lo-googlecollection/index.html)
           - Immutable Collections: 还在使用 Collections.unmodifiableXXX() ？ Immutable Collections 这才是真正的不可修改的集合
           - Multiset: 看看如何把重复的元素放入一个集合
