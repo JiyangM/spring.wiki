@@ -51,6 +51,7 @@
 - [建议使用LocalDateTime](https://www.javazhiyin.com/42810.html)
 - [redis 搜索 scan 6 match user_token* count 5 ](https://www.javazhiyin.com/42753.html)
 
+
 ### spring
   - #### [spring shiro](https://segmentfault.com/a/1190000014479154)
   - #### [spring security ](https://github.com/JiyangM/spring/wiki)
@@ -58,6 +59,7 @@
   - #### [spring boot mail](https://mrbird.cc/Spring-Boot-Email.html)
   - #### [spring @bean相关注解 @profile,@scope,@lazy,@depends-on @primary](https://www.javazhiyin.com/40296.html)
   - #### [spring 30+ 常用注解](https://www.javazhiyin.com/39770.html)
+  - #### [spring boot 整合 ES](https://mp.weixin.qq.com/s/QnyCzmTMTMLGPptoIeMDjA)
 
 ### [lombook](https://github.com/JiyangM/spring/wiki/lombook)
 
