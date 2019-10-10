@@ -54,6 +54,7 @@
 - [redis 搜索 scan 6 match user_token* count 5 ](https://www.javazhiyin.com/42753.html)
 - [nginx](https://juejin.im/post/5d81906c518825300a3ec7ca)
 - [jdk13 Switch 、Text Blocks](https://juejin.im/post/5d7ee7e65188253849631823#comment)
+- [JWT 实现](https://juejin.im/post/5d9b2444e51d45781e0f5dec)
 
 
 ### spring
