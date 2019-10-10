@@ -12,6 +12,7 @@
   - [ParameterNames]()
   - [Arrays.parallel]()
   - [Math]()
+  - [整洁代码技巧](https://juejin.im/post/5d8db248f265da5b81793861)
   - [16种常用工具](https://juejin.im/post/5d4a25b351882505c105cc6e) 
   - [AOP DEMO](https://juejin.im/post/5d48d97df265da039134fbc3)
   - [Consumer、Supplier、Predicate](https://juejin.im/post/5d43c8a66fb9a06ade10f1d8)
