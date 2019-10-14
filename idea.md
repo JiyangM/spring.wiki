@@ -159,3 +159,8 @@ BufferedReader 右键->get relevate example
 ### sonarLine 代码检测
 
 ### .ignore 忽略不需要提交的文件
+
+
+---
+
+### 使用工具条上的“plugins ” 生成没mybatis插件生成代码
