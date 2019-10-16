@@ -22,9 +22,12 @@
 
 ### 移动代码 command + shift + 上下
 
+### 代码包裹 command+ option + T
+
 ```
 收藏类或者方法，将光标移动到方法名上，Alt+shift+f
 ```
+
 
 #### run anything
 
