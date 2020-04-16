@@ -263,3 +263,6 @@
    - XMLDecoder
 - java.lang
    - AutoCloseable
+- java.security
+   - [AccessController](https://juejin.im/post/5b693511e51d45195113866a)
+   - [SecurityManager](https://juejin.im/post/5b693511e51d45195113866a)
