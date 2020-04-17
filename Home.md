@@ -266,3 +266,6 @@
 - java.security
    - [AccessController](https://juejin.im/post/5b693511e51d45195113866a)
    - [SecurityManager](https://juejin.im/post/5b693511e51d45195113866a)
+- java.util
+   - function
+       - [BiConsumer](https://www.yiibai.com/geek/detail/518)
