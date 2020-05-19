@@ -20,4 +20,16 @@ C:一个错误监控线程
 D:四个IO线程(insert buffer thread\log thread\write thread\read thread)
 
 ---
-![缓冲池](https://github.com/JiyangM/spring/blob/master/resources/images/inndob.png)
+### mysql内存结构-缓冲池
+
+- InnoDB buffer pool
+  - data page
+  - index page
+  - insert buffer
+  - lock info 
+  - 自适应哈希索引
+  - 数据字典信息
+- 重做日志缓冲（redo log buffer）
+- 额外的缓冲池
+
+
