@@ -18,3 +18,6 @@ B:一个lock 监控线程
 C:一个错误监控线程
 
 D:四个IO线程(insert buffer thread\log thread\write thread\read thread)
+
+---
+![缓冲池](https://img-blog.csdn.net/20160605131111265)
