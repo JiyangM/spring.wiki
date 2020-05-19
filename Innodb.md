@@ -22,6 +22,10 @@ D:四个IO线程(insert buffer thread\log thread\write thread\read thread)
 ---
 ### mysql内存结构-缓冲池
 
+应用系统分层架构，为了加速数据访问，会把最常访问的数据，放在缓存(cache)里，避免每次都去访问数据库。
+操作系统，会有缓冲池(buffer pool)机制，避免每次访问磁盘，以加速数据的访问。 
+MySQL作为一个存储系统，同样具有缓冲池(buffer pool)机制，以避免每次查询数据都进行磁盘IO。
+
 - 缓冲池（InnoDB buffer pool）
   - data page
   - index page
