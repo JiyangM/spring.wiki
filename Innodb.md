@@ -83,3 +83,8 @@ MySQL服务启动一段时间后，InnoDB会将经常访问的数据（包括业
 
 **innodb_buffer_pool_load_aborr**:
 默认为关闭OFF。如果开启该参数，即便开启InnoDB预热功能，启动MySQL服务室，MySQL也不会将本地硬盘的热数据加载到InnoDB缓冲池中。
+
+
+---
+
+https://blog.csdn.net/alexdamiao/article/details/51590118
