@@ -71,7 +71,15 @@ MySQL服务启动一段时间后，InnoDB会将经常访问的数据（包括业
 
 **innodb_buffer_dump_at_shutdown**：
 默认为关闭OFF。如果开启该参数，停止MySQL服务时，InnoDB将InnoDB缓冲池中的热数据保存到本地硬盘。
-**innodb_buffer_pool_load_at_startup:**默认为关闭OFF。如果开启该参数，启动MySQL服务时，MySQL将本地热数据加载到InnoDB缓冲池中。
-**innodb_buffer_pool_load_now:**默认为关闭OFF。如果开启该参数，停止MySQL服务时，以手动方式将InnoDB缓存池中的热数据保存到本地硬盘。
-**innodb_buffer_pool_filename:**如果开启InnoDB预热功能，停止MySQL服务时，MySQL将InnoDB缓冲池中的热数据保存到数据库根目录中，默认文件名为ib_buffer_pool.
-**innodb_buffer_pool_load_aborr**:默认为关闭OFF。如果开启该参数，即便开启InnoDB预热功能，启动MySQL服务室，MySQL也不会将本地硬盘的热数据加载到InnoDB缓冲池中。
+
+**innodb_buffer_pool_load_at_startup:**
+默认为关闭OFF。如果开启该参数，启动MySQL服务时，MySQL将本地热数据加载到InnoDB缓冲池中。
+
+**innodb_buffer_pool_load_now:**
+默认为关闭OFF。如果开启该参数，停止MySQL服务时，以手动方式将InnoDB缓存池中的热数据保存到本地硬盘。
+
+**innodb_buffer_pool_filename:**
+如果开启InnoDB预热功能，停止MySQL服务时，MySQL将InnoDB缓冲池中的热数据保存到数据库根目录中，默认文件名为ib_buffer_pool.
+
+**innodb_buffer_pool_load_aborr**:
+默认为关闭OFF。如果开启该参数，即便开启InnoDB预热功能，启动MySQL服务室，MySQL也不会将本地硬盘的热数据加载到InnoDB缓冲池中。
