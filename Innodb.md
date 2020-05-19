@@ -67,7 +67,7 @@ innodb_old_blocks_pct:控制old page子链表在LRU链表中的长度。
 innodb_old_blocks_time:控制old page子链表的数据页移动到new page 子链表中的时机。
 
 
-#### 3.缓冲池数据预热
+#### 3.缓冲池数据预读
 
 MySQL服务启动一段时间后，InnoDB会将经常访问的数据（包括业务数据，管理数据）置入InnoDB缓冲池中，即InnoDB缓冲池保存的是频繁访问的数据（简称热数据）。当InnoDB缓冲池的大小是几十GB甚至是几百GB时，由于某些原因（例如数据库定期维护）重启MySQL服务，如何将之前InnoDB缓冲池中的热数据重新加载到InnoDB缓冲池中？简单地说：如何对InnoDB缓冲池进行预热，以便于MySQL服务器快速地恢复到重启MySQL服务之前的性能状态？
 
@@ -88,7 +88,11 @@ MySQL服务启动一段时间后，InnoDB会将经常访问的数据（包括业
 **innodb_buffer_pool_load_aborr**:
 默认为关闭OFF。如果开启该参数，即便开启InnoDB预热功能，启动MySQL服务室，MySQL也不会将本地硬盘的热数据加载到InnoDB缓冲池中。
 
+#### 3.缓冲池数据预读失效 缓冲池污染
+
+https://blog.csdn.net/weixin_40869022/article/details/103020194
 
 ---
 https://blog.csdn.net/wuhenyouyuyouyu/article/details/93377605
 https://blog.csdn.net/alexdamiao/article/details/51590118
+https://www.sohu.com/a/322957463_178889
