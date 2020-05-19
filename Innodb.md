@@ -22,7 +22,7 @@ D:四个IO线程(insert buffer thread\log thread\write thread\read thread)
 ---
 ### mysql内存结构-缓冲池
 
-- InnoDB buffer pool
+- 缓冲池（InnoDB buffer pool）
   - data page
   - index page
   - insert buffer
